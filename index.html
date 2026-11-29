@@ -85,7 +85,7 @@
       overflow: hidden;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
-    .card.urgent { border-color: rgba(248, 113, 113, 0.4); }
+    .card.highlight { border-color: rgba(56, 189, 248, 0.4); }
 
     /* Collapsible Trigger */
     .card-trigger {
@@ -133,8 +133,9 @@
       font-weight: 700;
       text-transform: uppercase;
     }
-    .tag-red { background: rgba(248, 113, 113, 0.2); color: var(--red); border: 1px solid rgba(248, 113, 113, 0.3); }
+    .tag-green { background: rgba(52, 211, 153, 0.2); color: var(--green); border: 1px solid rgba(52, 211, 153, 0.3); }
     .tag-gold { background: rgba(251, 191, 36, 0.2); color: var(--gold); border: 1px solid rgba(251, 191, 36, 0.3); }
+    .tag-blue { background: rgba(56, 189, 248, 0.2); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
 
     /* Maps & Action Links */
     .maps-block {
@@ -294,7 +295,7 @@
     <div id="tab-itinerary" class="tab-content active">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
         <h3 style="font-size: 1.05rem; color: #fff;">Programma Giornaliero</h3>
-        <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per dettagli & navigatore</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per dettagli & trattorie</span>
       </div>
 
       <!-- Giorno 1 -->
@@ -302,7 +303,7 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle">Sabato 26 Dicembre &bull; 5 min auto</div>
-            <div class="card-name">Arrivo, Spesa & Colle Bassa</div>
+            <div class="card-name">Arrivo, Spesa & Cena a Colle Bassa</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
@@ -311,15 +312,15 @@
             <strong>Check-in:</strong> Dalle 15:00 a Casailcambio (Codice: <code>HM3CE4A43D</code>).
           </div>
           <div class="day-detail-block">
-            <strong>Spesa:</strong> Coop Supermercato a Colle Bassa per provviste festive.
+            <strong>Spesa:</strong> Coop Supermercato a Colle Bassa per provviste della settimana.
           </div>
           <div class="day-detail-block">
-            <strong>Serata:</strong> Passeggiata in Piazza Arnolfo di Cambio e cena tipica toscana.
+            <strong>Cena tipica onesta:</strong> <em>Antica Trattoria Paradisi</em> in Piazza Arnolfo (primi toscani e carne a prezzi giusti) o la casalinga <em>Trattoria Bel Mi' Colle</em>.
           </div>
           <div class="maps-block">
             <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Alloggio (Ponelle)</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Coop+Colle+di+Val+d'Elsa+Via+Valdelsa" target="_blank" class="btn-maps">🛒 Coop Supermercato</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Piazza+Arnolfo+di+Cambio+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Piazza Arnolfo</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Trattoria Paradisi</a>
           </div>
         </div>
       </div>
@@ -329,23 +330,23 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle">Domenica 27 Dicembre &bull; 14 min auto</div>
-            <div class="card-name">Monteriggioni & Abbadia a Isola</div>
+            <div class="card-name">Monteriggioni & Bar dell'Orso</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Mattina:</strong> Mura medievali di Monteriggioni e passeggiata sui camminamenti di ronda con vista panoramica sulla campagna senese.
+            <strong>Mattina:</strong> Mura medievali di Monteriggioni e passeggiata panoramica.
           </div>
           <div class="day-detail-block">
-            <strong>Pranzo:</strong> Ristorante <em>Il Pozzo</em> o <em>Antico Travaglio</em> nella piazza del castello.
+            <strong>Pranzo tipico ed economico:</strong> <strong>Bar dell'Orso</strong> ai piedi di Monteriggioni (istituzione toscana: pici al cinghiale, ribollita fumante, tagliate e salumi a prezzi super abbordabili).
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Breve sosta ad Abbadia a Isola (complesso monastico lungo la Francigena) e rientro pomeridiano.
+            <strong>Pomeriggio:</strong> Breve sosta ad Abbadia a Isola e spaccio <em>Salcis</em> per pecorini locali.
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-park">🅿️ Parcheggio Castello Monteriggioni</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Castello+di+Monteriggioni" target="_blank" class="btn-maps">🗺️ Borgo di Monteriggioni</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-park">🅿️ Parcheggio Castello</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" class="btn-maps">🐻 Bar dell'Orso (Pranzo Tipico)</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Abbadia+a+Isola+Monteriggioni" target="_blank" class="btn-maps">🗺️ Abbadia a Isola</a>
           </div>
         </div>
@@ -356,24 +357,24 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle">Lunedì 28 Dicembre &bull; Treno No-Stress</div>
-            <div class="card-name">Firenze (Zero Traffico & ZTL)</div>
+            <div class="card-name">Firenze (Trattoria Tipica & Centro)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Logistica:</strong> Auto fino alla Stazione di Poggibonsi (10 min con ampio parcheggio). Treno regionale per Firenze SMN (~50 min).
+            <strong>Logistica:</strong> Parcheggio Stazione Poggibonsi + treno diretto per Firenze SMN (~50 min).
           </div>
           <div class="day-detail-block">
-            <strong>A piedi:</strong> Santa Maria Novella $\rightarrow$ Duomo $\rightarrow$ Piazza Signoria $\rightarrow$ Ponte Vecchio $\rightarrow$ Oltrarno.
+            <strong>Pranzo tipico onesto a Firenze:</strong> Schiacciata toscana al volo o sosta alla storica <em>Trattoria Mario</em> / <em>Sergio Gozzi</em> vicino a San Lorenzo (cucina casalinga fiorentina economica).
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Uffizi / Accademia o shopping natalizio in Piazza della Repubblica.
+            <strong>Pomeriggio:</strong> Duomo, Piazza Signoria, Ponte Vecchio e Oltrarno a piedi.
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Stazione+Ferroviaria+Poggibonsi-San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio Stazione Poggibonsi</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Stazione+Ferroviaria+Poggibonsi-San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio Poggibonsi</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Stazione+Firenze+Santa+Maria+Novella" target="_blank" class="btn-maps">🚆 Stazione Firenze SMN</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Galleria+degli+Uffizi+Firenze" target="_blank" class="btn-maps">🗺️ Galleria degli Uffizi</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Mario+Firenze" target="_blank" class="btn-maps">🍽️ Trattoria Mario (Firenze)</a>
           </div>
         </div>
       </div>
@@ -383,20 +384,19 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle">Martedì 29 Dicembre &bull; 18 min auto</div>
-            <div class="card-name">San Gimignano & Colline della Vernaccia</div>
+            <div class="card-name">San Gimignano & Pranzo in Fattoria</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Mattina:</strong> Porta San Giovanni, Piazza della Cisterna, gelato artigianale da <em>Dondoli</em> e vista dalle mura della Rocca di Montestaffoli.
+            <strong>Mattina:</strong> Porta San Giovanni, Piazza della Cisterna, gelato da <em>Dondoli</em> e Rocca di Montestaffoli.
           </div>
           <div class="day-detail-block">
-            <strong>Pranzo / Degustazione:</strong> Pranzo con vista torri e Vernaccia DOCG presso <em>Fattoria Poggio Alloro</em> (su prenotazione, tel. 0577 950153).
+            <strong>Pranzo:</strong> <em>Fattoria Poggio Alloro</em> (pranzo contadino con camino acceso e Vernaccia, prezzi da agriturismo) oppure tagliere toscano e zuppa all'<em>Osteria del Carcere</em>.
           </div>
           <div class="maps-block">
             <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio 1 Giubileo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+2+Montemaggio+San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio 2 Montemaggio</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Cisterna+San+Gimignano" target="_blank" class="btn-maps">🗺️ Piazza della Cisterna</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps">🍷 Fattoria Poggio Alloro</a>
           </div>
@@ -408,7 +408,7 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle">Mercoledì 30 Dicembre &bull; 22 min auto</div>
-            <div class="card-name">Siena, Piazza del Campo & Duomo</div>
+            <div class="card-name">Siena, Osteria Verace & Duomo</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
@@ -417,43 +417,43 @@
             <strong>Parcheggio:</strong> Parcheggio Santa Caterina (con scale mobili dirette per il Duomo).
           </div>
           <div class="day-detail-block">
-            <strong>Visite:</strong> Duomo di Siena e Libreria Piccolomini con OPA SI Pass. Discesa in Piazza del Campo con la Torre del Mangia.
+            <strong>Pranzo a Siena:</strong> <em>Osteria Non Ritorno</em> o <em>Osteria Il Grattacielo</em> (storiche osterie senesi rustiche con taglieri e primi veraci a prezzi popolari).
           </div>
           <div class="day-detail-block">
-            <strong>Dolci senesi:</strong> Ricciarelli e panforte artigianali caldi da <em>Nannini</em> o <em>Bini</em>.
+            <strong>Pomeriggio:</strong> Duomo, Piazza del Campo e dolci tipici da <em>Bini</em> o <em>Nannini</em>.
           </div>
           <div class="maps-block">
             <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Santa+Caterina+Siena" target="_blank" class="btn-park">🅿️ Parcheggio Santa Caterina</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Piazza+del+Duomo+Siena" target="_blank" class="btn-maps">🗺️ Duomo di Siena</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Il+Grattacielo+Siena" target="_blank" class="btn-maps">🍽️ Osteria Il Grattacielo</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Piazza+del+Campo+Siena" target="_blank" class="btn-maps">🗺️ Piazza del Campo</a>
           </div>
         </div>
       </div>
 
-      <!-- Giorno 6 -->
-      <div class="card urgent" onclick="toggleCard(this)">
+      <!-- Giorno 6: CAPODANNO OSTERIA ONESTA -->
+      <div class="card highlight" onclick="toggleCard(this)">
         <div class="card-trigger">
           <div class="card-title-group">
-            <div class="card-subtitle" style="color: var(--red);">Giovedì 31 Dicembre &bull; 5 min auto</div>
-            <div class="card-name">Colle Alta & Cenone di San Silvestro</div>
+            <div class="card-subtitle" style="color: var(--accent);">Giovedì 31 Dicembre &bull; 5 min auto</div>
+            <div class="card-name">Colle Alta & Capodanno in Osteria Tradizionale</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Mattina:</strong> Ascensore panoramico per Colle Alta, camminamento medievale di Via delle Volte e Museo del Cristallo.
+            <strong>Mattina:</strong> Ascensore panoramico per Colle Alta, camminamento di Via delle Volte e Museo del Cristallo.
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Riposo a Casailcambio.
+            <strong>Pomeriggio:</strong> Relax a Casailcambio.
           </div>
           <div class="day-detail-block">
-            <strong>Cenone nel borgo:</strong> Ristorante a Colle Alta (<em>Portanova Hosteria</em>, <em>Il Frantoio</em>) o Colle Bassa (<em>Bel Mi' Colle</em>) e brindisi. Rientro a casa a Ponelle in 5 minuti senza traffico.
+            <strong>Cena di San Silvestro in Trattoria Locale:</strong> Prenota per tempo alla storica <strong>Antica Trattoria Paradisi</strong> in Piazza Arnolfo o al rustico <strong>Ristorante La Speranza</strong> (brace e cucina casalinga a prezzi onesti fuori dai circuiti gourmet). Poi brindisi in piazza a Colle Bassa e <strong>rientro a casa in 5 minuti</strong>.
           </div>
           <div class="maps-block">
             <a href="https://www.google.com/maps/search/?api=1&query=Ascensore+Il+Baluardo+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio & Ascensore Baluardo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Museo+del+Cristallo+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Museo del Cristallo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Via+delle+Volte+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Via delle Volte</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Portanova+Hosteria+Enoteca+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Portanova Hosteria</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Trattoria Paradisi</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+La+Speranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🥩 Trattoria La Speranza (Brace)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Piazza+Arnolfo+di+Cambio+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Piazza Arnolfo</a>
           </div>
         </div>
       </div>
@@ -499,13 +499,12 @@
             <strong>Cosa vedere:</strong> Piazza dei Priori (palazzo comunale più antico di Toscana), botteghe tradizionali dell'alabastro e Teatro Romano di Vallebuona.
           </div>
           <div class="day-detail-block">
-            <strong>Pranzo:</strong> <em>Osteria dei Poeti</em> o <em>Da Sacco</em>.
+            <strong>Pranzo tipico a Volterra:</strong> <em>Osteria dei Poeti</em> o piatti caldi al <em>Ristorante Da Sacco</em>.
           </div>
           <div class="maps-block">
             <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" class="btn-park">🅿️ Parcheggio P.za Martiri (Centro)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+La+Dogana+Volterra" target="_blank" class="btn-park">🅿️ Parcheggio Dogana</a>
             <a href="https://www.google.com/maps/search/?api=1&query=Piazza+dei+Priori+Volterra" target="_blank" class="btn-maps">🗺️ Piazza dei Priori</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Teatro+Romano+di+Volterra" target="_blank" class="btn-maps">🗺️ Teatro Romano</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+dei+Poeti+Volterra" target="_blank" class="btn-maps">🍽️ Osteria dei Poeti</a>
           </div>
         </div>
       </div>
@@ -530,82 +529,70 @@
       </div>
     </div>
 
-    <!-- TAB 2: PRENOTAZIONI CON LINK VERIFICATI -->
+    <!-- TAB 2: OSTERIE ECONOMICHE & PRENOTAZIONI -->
     <div id="tab-bookings" class="tab-content">
       <div style="margin-bottom: 12px;">
-        <h3 style="font-size: 1.05rem; color: #fff;">Ristoranti & Prenotazioni Verificate</h3>
-        <p style="font-size: 0.8rem; color: var(--text-muted);">Locali aperti e verificati con link Maps e contatti diretti</p>
+        <h3 style="font-size: 1.05rem; color: #fff;">Trattorie Tipiche a Prezzi Onesti</h3>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">Cucina toscana verace, porzioni generose e conti leggeri</p>
       </div>
 
-      <!-- Cenone Colle -->
-      <div class="card urgent" onclick="toggleCard(this)">
+      <!-- Osterie Economiche a Colle e Dintorni -->
+      <div class="card highlight" onclick="toggleCard(this)">
         <div class="card-trigger">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-red">Urgente</span> &bull; 31 Dicembre</div>
-            <div class="card-name">1. Cenone San Silvestro a Colle</div>
+            <div class="card-subtitle"><span class="tag tag-green">Prezzi Onesti</span> &bull; Colle & Dintorni</div>
+            <div class="card-name">Trattorie Tradizionali Consigliate</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">A 5-7 minuti da Ponelle. Ristoranti storici verificati e attivi nel borgo:</p>
+          <p style="margin-bottom: 8px;">Cucina casereccia toscana senza i rincari dei locali turistici o dei cenoni gourmet:</p>
           <div class="links-list">
-            <!-- Portanova -->
+            <!-- Paradisi -->
             <div class="link-item">
               <div>
-                <strong>Portanova Hosteria Enoteca</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta &bull; Mura di Porta Nuova</span>
+                <strong>Antica Trattoria Paradisi</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa (P.za Arnolfo) &bull; Primi casalinghi, trippa e carne</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Portanova+Hosteria+Enoteca+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.osteriaportanova.it" target="_blank" class="btn-action">Sito ↗</a>
-                <a href="tel:+3905771793029" class="btn-phone">📞</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.anticatrattoriaparadisi.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577923747" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <!-- La Speranza -->
+            <div class="link-item">
+              <div>
+                <strong>Ristorante Trattoria La Speranza</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle campagna (SP 541) &bull; Brace a vista nel camino, prezzi popolari</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+La+Speranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577929696" class="btn-phone">📞 Chiama</a>
+              </div>
+            </div>
+            <!-- Bar dell'Orso -->
+            <div class="link-item">
+              <div>
+                <strong>Bar dell'Orso (Monteriggioni)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">A 10 min da Colle &bull; Pici al cinghiale, ribollita e taglieri (spesa ~20-25€)</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.bardellorso.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577304220" class="btn-phone">📞</a>
               </div>
             </div>
             <!-- Bel Mi Colle -->
             <div class="link-item">
               <div>
                 <strong>Trattoria Bel Mi' Colle</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa (Garibaldi) &bull; Carne e primi</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa (Via Garibaldi) &bull; Tradizione e filiera corta</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
                 <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Bel+Mi+Colle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
                 <a href="https://trattoriabelmicolle.com" target="_blank" class="btn-action">Sito ↗</a>
                 <a href="tel:+390577922837" class="btn-phone">📞</a>
-              </div>
-            </div>
-            <!-- Il Frantoio -->
-            <div class="link-item">
-              <div>
-                <strong>Ristorante Il Frantoio</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta (Via del Castello)</span>
-              </div>
-              <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+Il+Frantoio+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.ilfrantoiorestaurant.it" target="_blank" class="btn-action">Sito ↗</a>
-                <a href="tel:+390577923652" class="btn-phone">📞</a>
-              </div>
-            </div>
-            <!-- BIS -->
-            <div class="link-item">
-              <div>
-                <strong>BIS Osteria Contemporanea</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta (XX Settembre)</span>
-              </div>
-              <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=BIS+Osteria+Italiana+Contemporanea+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.osteriabis.it" target="_blank" class="btn-action">Sito ↗</a>
-                <a href="tel:+393387706128" class="btn-phone">📞</a>
-              </div>
-            </div>
-            <!-- Arnolfo -->
-            <div class="link-item">
-              <div>
-                <strong>Arnolfo Ristorante</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">2 Stelle Michelin &bull; Nuova Sede Rimembranza</span>
-              </div>
-              <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Viale+della+Rimembranza+24+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.arnolfo.com" target="_blank" class="btn-action">Prenota ↗</a>
               </div>
             </div>
           </div>
@@ -616,13 +603,13 @@
       <div class="card" onclick="toggleCard(this)">
         <div class="card-trigger">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-red">Alta Priorità</span> &bull; 28 Dicembre</div>
-            <div class="card-name">2. Uffizi / Accademia (Firenze)</div>
+            <div class="card-subtitle"><span class="tag tag-gold">Opzionale Online</span> &bull; 28 Dicembre</div>
+            <div class="card-name">Musei Firenze (Uffizi / Accademia)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Consigliato orario pomeridiano (14:30 o 15:00) per evitare file di oltre due ore sul piazzale.</p>
+          <p style="margin-bottom: 8px;">Solo se decidi di entrare nei musei al chiuso: orario pomeridiano consigliato per saltare la coda.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
@@ -647,7 +634,7 @@
         <div class="card-trigger">
           <div class="card-title-group">
             <div class="card-subtitle"><span class="tag tag-gold">Consigliata</span> &bull; 30 Dicembre</div>
-            <div class="card-name">3. OPA SI Pass (Duomo Siena)</div>
+            <div class="card-name">Duomo di Siena (OPA SI Pass)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
@@ -669,18 +656,18 @@
       <div class="card" onclick="toggleCard(this)">
         <div class="card-trigger">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-gold">Da Fissare</span> &bull; 29 Dic o 2 Gen</div>
-            <div class="card-name">4. Pranzo & Cantina Vernaccia</div>
+            <div class="card-subtitle"><span class="tag tag-blue">Opzionale</span> &bull; 29 Dic o 2 Gen</div>
+            <div class="card-name">Pranzo Contadino in Fattoria</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">A 15 minuti da Ponelle, per degustare la Vernaccia e pranzare affacciati sulle torri di San Gimignano.</p>
+          <p style="margin-bottom: 8px;">A 15 minuti da Ponelle, per pranzare vista torri di San Gimignano a prezzi da agriturismo.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>Fattoria Poggio Alloro</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Aperta (chiusa solo 24-26 dic e martedì sera)</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Pranzo con camino e vino tipico</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
                 <a href="https://www.google.com/maps/search/?api=1&query=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
@@ -746,7 +733,7 @@
     </button>
     <button class="nav-btn" onclick="switchTab('bookings', this)">
       <span class="nav-icon">📌</span>
-      <span>Prenotazioni</span>
+      <span>Trattorie & Visite</span>
     </button>
     <button class="nav-btn" onclick="switchTab('stay', this)">
       <span class="nav-icon">🏡</span>
