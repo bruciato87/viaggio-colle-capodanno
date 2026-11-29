@@ -67,21 +67,6 @@
       font-weight: 600;
     }
 
-    /* iOS install tip */
-    .ios-box {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(19, 28, 46, 0.8));
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      border-radius: 14px;
-      padding: 12px 14px;
-      margin-bottom: 20px;
-      font-size: 0.82rem;
-      color: #cbd5e1;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .ios-box span.icon { font-size: 1.3rem; }
-
     /* Views (Tab switching) */
     .tab-content { display: none; }
     .tab-content.active { display: block; animation: fadeIn 0.25s ease; }
@@ -146,10 +131,44 @@
     }
     .tag-red { background: rgba(248, 113, 113, 0.2); color: var(--red); border: 1px solid rgba(248, 113, 113, 0.3); }
     .tag-gold { background: rgba(251, 191, 36, 0.2); color: var(--gold); border: 1px solid rgba(251, 191, 36, 0.3); }
-    .tag-green { background: rgba(52, 211, 153, 0.2); color: var(--green); border: 1px solid rgba(52, 211, 153, 0.3); }
-    .tag-blue { background: rgba(56, 189, 248, 0.2); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
 
-    /* Action Links list */
+    /* Maps & Action Links */
+    .maps-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-maps:hover { background: rgba(56, 189, 248, 0.25); }
+    .btn-park {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.3);
+      color: var(--gold);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Links list */
     .links-list {
       display: flex;
       flex-direction: column;
@@ -201,7 +220,7 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(13, 19, 33, 0.92);
+      background: rgba(13, 19, 33, 0.94);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       border-top: 1px solid var(--card-border);
@@ -230,9 +249,8 @@
     }
     .nav-btn span.nav-icon { font-size: 1.25rem; }
     .nav-btn.active { color: var(--accent); }
-    .nav-btn.active span.nav-icon { transform: scale(1.1); transition: transform 0.2s; }
 
-    /* Summary info in Home tab */
+    /* Stay Banner */
     .stay-banner {
       background: linear-gradient(135deg, #1e293b, #0f172a);
       border: 1px solid var(--card-border);
@@ -264,22 +282,14 @@
     <!-- Top Bar -->
     <div class="top-bar">
       <div class="brand">Val d'Elsa <span>2026</span></div>
-      <div class="stay-pill">📍 Ponelle</div>
-    </div>
-
-    <!-- iOS instructions -->
-    <div class="ios-box">
-      <span class="icon">📲</span>
-      <div>
-        <strong>Aggiungi ad Home iPhone:</strong> Tocca <strong>Condividi</strong> in Safari e seleziona <strong>"Aggiungi alla schermata Home"</strong>.
-      </div>
+      <a href="https://maps.google.com/?q=Casailcambio,+Localit%C3%A0+Ponelle,+53034+Colle+di+Val+d'Elsa+SI" target="_blank" class="stay-pill">📍 Apri Alloggio su Maps</a>
     </div>
 
     <!-- TAB 1: ITINERARIO GIORNO PER GIORNO -->
     <div id="tab-itinerary" class="tab-content active">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
         <h3 style="font-size: 1.05rem; color: #fff;">Programma Giornaliero</h3>
-        <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per i dettagli</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per dettagli & navigatore</span>
       </div>
 
       <!-- Giorno 1 -->
@@ -296,10 +306,15 @@
             <strong>Check-in:</strong> Dalle 15:00 a Casailcambio (Codice: <code>HM3CE4A43D</code>).
           </div>
           <div class="day-detail-block">
-            <strong>Spesa & Rifornimento:</strong> Supermercato Coop a Colle Bassa (Via Valdelsa), aperto per fare scorte per i giorni festivi.
+            <strong>Spesa & Rifornimento:</strong> Supermercato Coop a Colle Bassa per provviste festive.
           </div>
           <div class="day-detail-block">
-            <strong>Serata:</strong> Passeggiata tranquilla in Piazza Arnolfo di Cambio illuminata a festa e cena tipica rilassata da <em>Bel Mi' Colle</em> o <em>Il Torrione</em>.
+            <strong>Serata:</strong> Passeggiata in Piazza Arnolfo di Cambio illuminata a festa e cena tipica.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Casailcambio,+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Alloggio (Ponelle)</a>
+            <a href="https://maps.google.com/?q=Coop+Colle+di+Val+d'Elsa+Via+Valdelsa" target="_blank" class="btn-maps">🛒 Coop Supermercato</a>
+            <a href="https://maps.google.com/?q=Piazza+Arnolfo+di+Cambio+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Piazza Arnolfo Parcheggio</a>
           </div>
         </div>
       </div>
@@ -321,7 +336,12 @@
             <strong>Pranzo:</strong> Ristorante <em>Il Pozzo</em> o <em>Antico Travaglio</em> nella piazza del castello.
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Breve sosta (3 min d'auto) all'antico complesso monastico di Abbadia a Isola (tappa della Via Francigena) e rientro pomeridiano per relax.
+            <strong>Pomeriggio:</strong> Breve sosta ad Abbadia a Isola (complesso monastico e Via Francigena) e rientro pomeridiano.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-park">🅿️ Parcheggio Castello Monteriggioni</a>
+            <a href="https://maps.google.com/?q=Monteriggioni+Castello" target="_blank" class="btn-maps">🗺️ Borgo di Monteriggioni</a>
+            <a href="https://maps.google.com/?q=Abbadia+a+Isola+Monteriggioni" target="_blank" class="btn-maps">🗺️ Abbadia a Isola</a>
           </div>
         </div>
       </div>
@@ -337,13 +357,18 @@
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Logistica:</strong> Auto fino alla Stazione di Poggibonsi (10 min da casa con parcheggio ampio). Treno regionale per Firenze SMN (~50 min).
+            <strong>Logistica:</strong> Auto fino al parcheggio della stazione di Poggibonsi (10-12 min da casa). Treno diretto per Firenze SMN (~50 min).
           </div>
           <div class="day-detail-block">
-            <strong>Itinerario a piedi:</strong> Santa Maria Novella $\rightarrow$ Duomo $\rightarrow$ Piazza Signoria $\rightarrow$ Ponte Vecchio $\rightarrow$ Oltrarno.
+            <strong>A piedi:</strong> Santa Maria Novella $\rightarrow$ Duomo $\rightarrow$ Piazza Signoria $\rightarrow$ Ponte Vecchio $\rightarrow$ Oltrarno.
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Visita agli Uffizi o Accademia (se prenotata) oppure shopping natalizio e cioccolata calda in Piazza della Repubblica. Rientro sereno in treno.
+            <strong>Pomeriggio:</strong> Uffizi o shopping natalizio e cioccolata calda in Piazza della Repubblica.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Stazione+Ferroviaria+Poggibonsi-San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio Stazione Poggibonsi</a>
+            <a href="https://maps.google.com/?q=Firenze+Santa+Maria+Novella" target="_blank" class="btn-maps">🗺️ Arrivo Treno: Firenze SMN</a>
+            <a href="https://maps.google.com/?q=Galleria+degli+Uffizi+Firenze" target="_blank" class="btn-maps">🗺️ Galleria Uffizi</a>
           </div>
         </div>
       </div>
@@ -359,13 +384,16 @@
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Mattina:</strong> Ingresso da Porta San Giovanni, Piazza della Cisterna, salita alla Rocca di Montestaffoli e gelato artigianale da <em>Dondoli</em>.
+            <strong>Mattina:</strong> Ingresso da Porta San Giovanni, Piazza della Cisterna, gelato da <em>Dondoli</em> e vista dalle mura della Rocca di Montestaffoli.
           </div>
           <div class="day-detail-block">
-            <strong>Pranzo / Degustazione:</strong> Pranzo con vista torri e assaggio di Vernaccia DOCG presso <em>Fattoria Poggio Alloro</em> (su prenotazione).
+            <strong>Pranzo / Degustazione:</strong> Pranzo con vista torri e degustazione di Vernaccia DOCG presso <em>Fattoria Poggio Alloro</em>.
           </div>
-          <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Rientro prima del calar del sole a Colle per relax in alloggio.
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio 1 Giubileo</a>
+            <a href="https://maps.google.com/?q=Parcheggio+2+Montemaggio+San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio 2 Montemaggio</a>
+            <a href="https://maps.google.com/?q=Piazza+della+Cisterna+San+Gimignano" target="_blank" class="btn-maps">🗺️ Piazza Cisterna</a>
+            <a href="https://maps.google.com/?q=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps">🍷 Fattoria Poggio Alloro</a>
           </div>
         </div>
       </div>
@@ -381,13 +409,19 @@
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Parcheggio:</strong> Parcheggio Santa Caterina (con scale mobili dirette per il Duomo).
+            <strong>Parcheggio consigliato:</strong> Parcheggio Santa Caterina (con scale mobili per salire direttamente al Duomo).
           </div>
           <div class="day-detail-block">
-            <strong>Visite:</strong> Duomo di Siena e Libreria Piccolomini con OPA SI Pass salta-fila. Discesa in Piazza del Campo con la Torre del Mangia.
+            <strong>Visite:</strong> Duomo di Siena e Libreria Piccolomini. Discesa in Piazza del Campo con la Torre del Mangia.
           </div>
           <div class="day-detail-block">
-            <strong>Shopping tipico:</strong> Ricciarelli e panforte artigianale senese appena sfornati da <em>Nannini</em> o <em>Bini</em>.
+            <strong>Shopping tipico:</strong> Ricciarelli e panforte artigianale da <em>Nannini</em> o <em>Bini</em>.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Parcheggio+Santa+Caterina+Siena" target="_blank" class="btn-park">🅿️ Parcheggio Santa Caterina</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Il+Campo+Siena" target="_blank" class="btn-park">🅿️ Parcheggio Il Campo</a>
+            <a href="https://maps.google.com/?q=Duomo+di+Siena" target="_blank" class="btn-maps">🗺️ Duomo di Siena</a>
+            <a href="https://maps.google.com/?q=Piazza+del+Campo+Siena" target="_blank" class="btn-maps">🗺️ Piazza del Campo</a>
           </div>
         </div>
       </div>
@@ -403,13 +437,19 @@
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Mattina:</strong> Ascensore panoramico per Colle Alta, camminamento coperto di Via delle Volte e visita al Museo del Cristallo.
+            <strong>Mattina:</strong> Ascensore panoramico del Baluardo per Colle Alta, camminamento coperto di Via delle Volte e Museo del Cristallo.
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio:</strong> Riposo assoluto in alloggio a Ponelle e preparativi per il cenone.
+            <strong>Pomeriggio:</strong> Riposo assoluto a Casailcambio.
           </div>
           <div class="day-detail-block">
-            <strong>Notte di Capodanno:</strong> Cenone nel centro storico di Colle (<em>Osteria del Portico</em>, <em>Bel Mi' Colle</em> o <em>Arnolfo</em>) e brindisi in piazza. <strong>Rientro in 5 minuti</strong> a casa senza toccare strade trafficate!
+            <strong>Notte di Capodanno:</strong> Cenone nel centro storico di Colle e brindisi. <strong>Rientro a Ponelle in 5 minuti</strong> senza code né superstrada.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Ascensore+Il+Baluardo+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio & Ascensore Baluardo</a>
+            <a href="https://maps.google.com/?q=Museo+del+Cristallo+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Museo del Cristallo</a>
+            <a href="https://maps.google.com/?q=Via+delle+Volte+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Via delle Volte</a>
+            <a href="https://maps.google.com/?q=Osteria+del+Portico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Osteria del Portico</a>
           </div>
         </div>
       </div>
@@ -428,10 +468,15 @@
             <strong>Mattina:</strong> Risveglio rilassato del primo giorno dell'anno.
           </div>
           <div class="day-detail-block">
-            <strong>Pomeriggio (14:00):</strong> Camminata rigenerante lungo il fiume Elsa (Sentierelsa), famoso per le acque turchesi e la Cascata del Diborrato (ingresso a 5 min da casa).
+            <strong>Pomeriggio:</strong> Camminata lungo le acque turchesi del Fiume Elsa e Cascata del Diborrato (Sentierelsa).
           </div>
           <div class="day-detail-block">
-            <strong>Tramonto:</strong> Breve giro al borgo tranquillo di Casole d'Elsa prima di una cena informale a Colle.
+            <strong>Tramonto:</strong> Breve giro al borgo panoramico di Casole d'Elsa.
+          </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Parcheggio+Sentierelsa+Ponte+di+Spugna" target="_blank" class="btn-park">🅿️ Parcheggio Sentierelsa (Ponte Spugna)</a>
+            <a href="https://maps.google.com/?q=Cascata+del+Diborrato+Sentierelsa" target="_blank" class="btn-maps">🗺️ Cascata del Diborrato</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Casole+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio Casole d'Elsa</a>
           </div>
         </div>
       </div>
@@ -447,13 +492,16 @@
         </div>
         <div class="card-body">
           <div class="day-detail-block">
-            <strong>Cosa vedere:</strong> Piazza dei Priori (palazzo comunale più antico di Toscana), botteghe tradizionali dell'alabastro e belvedere sul Teatro Romano.
+            <strong>Cosa vedere:</strong> Piazza dei Priori (palazzo comunale più antico di Toscana), botteghe dell'alabastro e belvedere sul Teatro Romano di Vallebuona.
           </div>
           <div class="day-detail-block">
-            <strong>Pranzo:</strong> <em>Osteria dei Poeti</em> (cinghiale e zuppe toscane).
+            <strong>Pranzo:</strong> <em>Osteria dei Poeti</em> o <em>Da Sacco</em>.
           </div>
-          <div class="day-detail-block">
-            <strong>Serata:</strong> Ultima cena a Colle di Val d'Elsa per salutare il borgo.
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" class="btn-park">🅿️ Parcheggio P.za Martiri (Centro)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+La+Dogana+Volterra" target="_blank" class="btn-park">🅿️ Parcheggio Dogana</a>
+            <a href="https://maps.google.com/?q=Piazza+dei+Priori+Volterra" target="_blank" class="btn-maps">🗺️ Piazza dei Priori</a>
+            <a href="https://maps.google.com/?q=Teatro+Romano+di+Volterra" target="_blank" class="btn-maps">🗺️ Teatro Romano</a>
           </div>
         </div>
       </div>
@@ -471,6 +519,9 @@
           <div class="day-detail-block">
             Check-out entro le ore 11:00 da Casailcambio e rientro sereno a casa.
           </div>
+          <div class="maps-block">
+            <a href="https://maps.google.com/?q=Casailcambio,+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Alloggio Ponelle</a>
+          </div>
         </div>
       </div>
     </div>
@@ -479,7 +530,7 @@
     <div id="tab-bookings" class="tab-content">
       <div style="margin-bottom: 12px;">
         <h3 style="font-size: 1.05rem; color: #fff;">Prenotazioni Chiave</h3>
-        <p style="font-size: 0.8rem; color: var(--text-muted);">Tocca ogni card per visualizzare i link ufficiali e i dettagli</p>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">Tocca ogni card per link ufficiali, siti web e posizioni Maps</p>
       </div>
 
       <!-- Cenone -->
@@ -492,35 +543,47 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">A 5-7 minuti dall'alloggio: blocca il tavolo entro metà dicembre per evitare il tutto esaurito.</p>
+          <p style="margin-bottom: 8px;">A 5-7 minuti da Ponelle: blocca il tavolo entro metà dicembre per evitare il sold out.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>Osteria del Portico</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta &bull; Tradizione senese</span>
               </div>
-              <a href="https://www.osteriadelportico.it" target="_blank" class="btn-action">Sito Web ↗</a>
+              <div style="display: flex; gap: 6px;">
+                <a href="https://maps.google.com/?q=Osteria+del+Portico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.osteriadelportico.it" target="_blank" class="btn-action">Sito ↗</a>
+              </div>
             </div>
             <div class="link-item">
               <div>
                 <strong>Bel Mi' Colle</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa &bull; Carne e primi</span>
               </div>
-              <a href="tel:+390577922797" class="btn-phone">📞 Chiama</a>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://maps.google.com/?q=Trattoria+Bel+Mi'+Colle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577922797" class="btn-phone">📞 Chiama</a>
+              </div>
             </div>
             <div class="link-item">
               <div>
                 <strong>Officina Cucina Popolare</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta &bull; Rustico curato</span>
               </div>
-              <a href="https://www.officinacucinapopolare.it" target="_blank" class="btn-action">Sito Web ↗</a>
+              <div style="display: flex; gap: 6px;">
+                <a href="https://maps.google.com/?q=L'Officina+della+Cucina+Popolare+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.officinacucinapopolare.it" target="_blank" class="btn-action">Sito ↗</a>
+              </div>
             </div>
             <div class="link-item">
               <div>
                 <strong>Ristorante Arnolfo</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">2 Stelle Michelin &bull; Notte Speciale</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">2 Stelle Michelin &bull; Esperienza unica</span>
               </div>
-              <a href="https://www.arnolfo.com" target="_blank" class="btn-action">Prenota ↗</a>
+              <div style="display: flex; gap: 6px;">
+                <a href="https://maps.google.com/?q=Ristorante+Arnolfo+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.arnolfo.com" target="_blank" class="btn-action">Prenota ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -536,12 +599,12 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Se decidi di entrare nei musei principali, prenota la fascia oraria (consigliato 14:30 o 15:00) per evitare 2 ore di fila.</p>
+          <p style="margin-bottom: 8px;">Consigliato orario pomeridiano (14:30 o 15:00) per evitare file di oltre due ore sul piazzale.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>B-Ticket Ufficiale Uffizi</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietteria statale senza rincari</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietteria ufficiale statale</span>
               </div>
               <a href="https://www.b-ticket.com/b-ticket/uffizi/" target="_blank" class="btn-action">Biglietti ↗</a>
             </div>
@@ -566,7 +629,7 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Accesso salta-fila a Duomo, Libreria Piccolomini, Cripta e Museo dell'Opera.</p>
+          <p style="margin-bottom: 8px;">Pass unico salta-fila per Duomo, Libreria Piccolomini, Cripta e Museo dell'Opera.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
@@ -589,21 +652,27 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">A 15 minuti da Ponelle, per gustare i vini toscani e pranzare affacciati sulle colline.</p>
+          <p style="margin-bottom: 8px;">A 15 minuti da Ponelle, per degustare la Vernaccia e pranzare affacciati sulle torri di San Gimignano.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>Fattoria Poggio Alloro</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Degustazione e pranzo vista torri</span>
               </div>
-              <a href="https://fattoriapoggioalloro.com" target="_blank" class="btn-action">Prenota ↗</a>
+              <div style="display: flex; gap: 6px;">
+                <a href="https://maps.google.com/?q=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://fattoriapoggioalloro.com" target="_blank" class="btn-action">Prenota ↗</a>
+              </div>
             </div>
             <div class="link-item">
               <div>
                 <strong>Tenuta Guardastelle</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Visite guidate e cantina</span>
               </div>
-              <a href="https://www.guardastelle.com" target="_blank" class="btn-action">Sito Web ↗</a>
+              <div style="display: flex; gap: 6px;">
+                <a href="https://maps.google.com/?q=Tenuta+Guardastelle+San+Gimignano" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.guardastelle.com" target="_blank" class="btn-action">Sito ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -614,7 +683,8 @@
     <div id="tab-stay" class="tab-content">
       <div class="stay-banner">
         <h2>Casailcambio</h2>
-        <p style="color: var(--text-muted); font-size: 0.88rem;">Località Ponelle, 53034 Colle di Val d'Elsa (SI)</p>
+        <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 8px;">Località Ponelle, 53034 Colle di Val d'Elsa (SI)</p>
+        <a href="https://maps.google.com/?q=Casailcambio,+Localit%C3%A0+Ponelle,+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="display: inline-flex; margin-bottom: 8px;">🗺️ Invia Posizione Casa a Google Maps</a>
         <div class="stay-grid">
           <div class="stay-cell">
             <div class="label">DATE</div>
@@ -637,17 +707,17 @@
 
       <div class="card">
         <div style="padding: 16px;">
-          <h4 style="color: #fff; margin-bottom: 8px;">🚗 Tempi di Spostamento da Ponelle</h4>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; list-style: none; display: flex; flex-direction: column; gap: 8px;">
-            <li>📍 <strong>Colle Bassa (Coop & Servizi):</strong> 3 km (~5 min)</li>
-            <li>📍 <strong>Colle Alta (Centro Storico):</strong> 4 km (~7 min o ascensore)</li>
-            <li>📍 <strong>Stazione di Poggibonsi:</strong> 8 km (~10-12 min)</li>
-            <li>📍 <strong>Sentierelsa (Parco Fluviale):</strong> 3.5 km (~6 min)</li>
-            <li>📍 <strong>Monteriggioni:</strong> 13 km (~14 min)</li>
-            <li>📍 <strong>San Gimignano:</strong> 15 km (~18 min)</li>
-            <li>📍 <strong>Siena:</strong> 25 km (~22 min di superstrada)</li>
-            <li>📍 <strong>Volterra:</strong> 28 km (~30 min panoramica)</li>
-          </ul>
+          <h4 style="color: #fff; margin-bottom: 12px;">🚗 Navigatore Rapido da Ponelle</h4>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <a href="https://maps.google.com/?q=Coop+Colle+di+Val+d'Elsa+Via+Valdelsa" target="_blank" class="btn-maps">🛒 Coop Colle Bassa (Spesa, 5 min)</a>
+            <a href="https://maps.google.com/?q=Ascensore+Il+Baluardo+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🅿️ Colle Alta (Ascensore Baluardo, 7 min)</a>
+            <a href="https://maps.google.com/?q=Stazione+Ferroviaria+Poggibonsi-San+Gimignano" target="_blank" class="btn-maps">🚆 Stazione Poggibonsi (Treno Firenze, 10 min)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Sentierelsa+Ponte+di+Spugna" target="_blank" class="btn-maps">🌊 Sentierelsa Fiume Elsa (6 min)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-maps">🏰 Monteriggioni Castello (14 min)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" class="btn-maps">🏰 San Gimignano P1 Giubileo (18 min)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Santa+Caterina+Siena" target="_blank" class="btn-maps">🏛️ Siena Parcheggio S. Caterina (22 min)</a>
+            <a href="https://maps.google.com/?q=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" class="btn-maps">🗿 Volterra Parcheggio Centro (30 min)</a>
+          </div>
         </div>
       </div>
     </div>
@@ -671,7 +741,6 @@
   </nav>
 
   <script>
-    // Tab Switching
     function switchTab(tabName, btn) {
       document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
@@ -680,12 +749,10 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // Collapsible Card Toggle
     function toggleCard(card) {
       card.classList.toggle('open');
     }
 
-    // Register Service Worker for PWA
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
