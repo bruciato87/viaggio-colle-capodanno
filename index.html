@@ -282,7 +282,10 @@
     <!-- Top Bar -->
     <div class="top-bar">
       <div class="brand">Val d'Elsa <span>2026</span></div>
-      <a href="https://maps.google.com/?q=Casailcambio,+Localit%C3%A0+Ponelle,+53034+Colle+di+Val+d'Elsa+SI" target="_blank" class="stay-pill">📍 Apri Alloggio su Maps</a>
+      <div style="display: flex; gap: 8px; align-items: center;">
+        <button onclick="forceRefresh()" style="background: rgba(255,255,255,0.08); border: 1px solid var(--card-border); color: #cbd5e1; padding: 4px 8px; border-radius: 8px; font-size: 0.72rem; cursor: pointer;">🔄 Aggiorna</button>
+        <a href="https://maps.google.com/?q=Casailcambio,+Localit%C3%A0+Ponelle,+53034+Colle+di+Val+d'Elsa+SI" target="_blank" class="stay-pill">📍 Maps Casa</a>
+      </div>
     </div>
 
     <!-- TAB 1: ITINERARIO GIORNO PER GIORNO -->
@@ -751,6 +754,18 @@
 
     function toggleCard(card) {
       card.classList.toggle('open');
+    }
+
+    function forceRefresh() {
+      if ('caches' in window) {
+        caches.keys().then((names) => {
+          Promise.all(names.map(name => caches.delete(name))).then(() => {
+            window.location.reload(true);
+          });
+        });
+      } else {
+        window.location.reload(true);
+      }
     }
 
     // Auto-update Service Worker
