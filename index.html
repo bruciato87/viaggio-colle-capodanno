@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <title>Colle di Val d'Elsa 2026</title>
+  
+  <!-- PWA & iOS Safari meta tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#090d16">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Viaggio Colle">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+
+  <style>
+    :root {
+      --bg: #090d16;
+      --card-bg: #131c2e;
+      --card-border: #23324d;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #fbbf24;
+      --red: #f87171;
+      --green: #34d399;
+      --nav-height: 64px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-top: max(env(safe-area-inset-top), 16px);
+      padding-bottom: calc(var(--nav-height) + max(env(safe-area-inset-bottom), 16px) + 20px);
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+    .container { max-width: 600px; margin: 0 auto; }
+
+    /* Top Header */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand span { color: var(--accent); }
+    .stay-pill {
+      font-size: 0.75rem;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 9999px;
+      font-weight: 600;
+    }
+
+    /* iOS install tip */
+    .ios-box {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(19, 28, 46, 0.8));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ios-box span.icon { font-size: 1.3rem; }
+
+    /* Views (Tab switching) */
+    .tab-content { display: none; }
+    .tab-content.active { display: block; animation: fadeIn 0.25s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Card styling */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .card.urgent { border-color: rgba(248, 113, 113, 0.4); }
+
+    /* Collapsible Trigger */
+    .card-trigger {
+      padding: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+    }
+    .card-trigger:active { background: rgba(255, 255, 255, 0.03); }
+    .card-title-group { display: flex; flex-direction: column; gap: 3px; }
+    .card-subtitle { font-size: 0.78rem; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+    .card-name { font-size: 1.02rem; font-weight: 700; color: #fff; }
+    .trigger-arrow {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      transition: transform 0.25s ease;
+      background: rgba(255, 255, 255, 0.05);
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+    .card.open .trigger-arrow { transform: rotate(180deg); color: var(--accent); background: rgba(56, 189, 248, 0.15); }
+
+    /* Collapsible Body */
+    .card-body {
+      display: none;
+      padding: 0 16px 16px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: 4px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .card.open .card-body { display: block; animation: fadeIn 0.2s ease; }
+
+    /* Badges */
+    .tag {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .tag-red { background: rgba(248, 113, 113, 0.2); color: var(--red); border: 1px solid rgba(248, 113, 113, 0.3); }
+    .tag-gold { background: rgba(251, 191, 36, 0.2); color: var(--gold); border: 1px solid rgba(251, 191, 36, 0.3); }
+    .tag-green { background: rgba(52, 211, 153, 0.2); color: var(--green); border: 1px solid rgba(52, 211, 153, 0.3); }
+    .tag-blue { background: rgba(56, 189, 248, 0.2); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+
+    /* Action Links list */
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .link-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(9, 13, 22, 0.7);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+    }
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--accent);
+      color: #090d16;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+    }
+    .btn-phone {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    /* Info Grid inside day card */
+    .day-detail-block {
+      background: rgba(9, 13, 22, 0.6);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+      font-size: 0.85rem;
+    }
+    .day-detail-block strong { color: #fff; }
+
+    /* Bottom Navigation Bar */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(13, 19, 33, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid var(--card-border);
+      height: calc(var(--nav-height) + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index: 100;
+    }
+    .nav-btn {
+      flex: 1;
+      height: 100%;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .nav-btn span.nav-icon { font-size: 1.25rem; }
+    .nav-btn.active { color: var(--accent); }
+    .nav-btn.active span.nav-icon { transform: scale(1.1); transition: transform 0.2s; }
+
+    /* Summary info in Home tab */
+    .stay-banner {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .stay-banner h2 { font-size: 1.15rem; color: #fff; margin-bottom: 6px; }
+    .stay-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.82rem;
+    }
+    .stay-cell {
+      background: rgba(255,255,255,0.03);
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .stay-cell .label { color: var(--text-muted); font-size: 0.72rem; }
+    .stay-cell .val { color: #fff; font-weight: 600; margin-top: 2px; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="brand">Val d'Elsa <span>2026</span></div>
+      <div class="stay-pill">📍 Ponelle</div>
+    </div>
+
+    <!-- iOS instructions -->
+    <div class="ios-box">
+      <span class="icon">📲</span>
+      <div>
+        <strong>Aggiungi ad Home iPhone:</strong> Tocca <strong>Condividi</strong> in Safari e seleziona <strong>"Aggiungi alla schermata Home"</strong>.
+      </div>
+    </div>
+
+    <!-- TAB 1: ITINERARIO GIORNO PER GIORNO -->
+    <div id="tab-itinerary" class="tab-content active">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <h3 style="font-size: 1.05rem; color: #fff;">Programma Giornaliero</h3>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per i dettagli</span>
+      </div>
+
+      <!-- Giorno 1 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Sabato 26 Dicembre &bull; 5 min auto</div>
+            <div class="card-name">Arrivo, Spesa & Colle Bassa</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Check-in:</strong> Dalle 15:00 a Casailcambio (Codice: <code>HM3CE4A43D</code>).
+          </div>
+          <div class="day-detail-block">
+            <strong>Spesa & Rifornimento:</strong> Supermercato Coop a Colle Bassa (Via Valdelsa), aperto per fare scorte per i giorni festivi.
+          </div>
+          <div class="day-detail-block">
+            <strong>Serata:</strong> Passeggiata tranquilla in Piazza Arnolfo di Cambio illuminata a festa e cena tipica rilassata da <em>Bel Mi' Colle</em> o <em>Il Torrione</em>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 2 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Domenica 27 Dicembre &bull; 14 min auto</div>
+            <div class="card-name">Monteriggioni & Abbadia a Isola</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Mattina:</strong> Mura medievali di Monteriggioni e passeggiata sui camminamenti di ronda con vista panoramica sulla campagna senese.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pranzo:</strong> Ristorante <em>Il Pozzo</em> o <em>Antico Travaglio</em> nella piazza del castello.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pomeriggio:</strong> Breve sosta (3 min d'auto) all'antico complesso monastico di Abbadia a Isola (tappa della Via Francigena) e rientro pomeridiano per relax.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 3 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Lunedì 28 Dicembre &bull; Treno No-Stress</div>
+            <div class="card-name">Firenze (Zero Traffico & ZTL)</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Logistica:</strong> Auto fino alla Stazione di Poggibonsi (10 min da casa con parcheggio ampio). Treno regionale per Firenze SMN (~50 min).
+          </div>
+          <div class="day-detail-block">
+            <strong>Itinerario a piedi:</strong> Santa Maria Novella $\rightarrow$ Duomo $\rightarrow$ Piazza Signoria $\rightarrow$ Ponte Vecchio $\rightarrow$ Oltrarno.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pomeriggio:</strong> Visita agli Uffizi o Accademia (se prenotata) oppure shopping natalizio e cioccolata calda in Piazza della Repubblica. Rientro sereno in treno.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 4 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Martedì 29 Dicembre &bull; 18 min auto</div>
+            <div class="card-name">San Gimignano & Colline della Vernaccia</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Mattina:</strong> Ingresso da Porta San Giovanni, Piazza della Cisterna, salita alla Rocca di Montestaffoli e gelato artigianale da <em>Dondoli</em>.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pranzo / Degustazione:</strong> Pranzo con vista torri e assaggio di Vernaccia DOCG presso <em>Fattoria Poggio Alloro</em> (su prenotazione).
+          </div>
+          <div class="day-detail-block">
+            <strong>Pomeriggio:</strong> Rientro prima del calar del sole a Colle per relax in alloggio.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 5 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Mercoledì 30 Dicembre &bull; 22 min auto</div>
+            <div class="card-name">Siena, Piazza del Campo & Duomo</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Parcheggio:</strong> Parcheggio Santa Caterina (con scale mobili dirette per il Duomo).
+          </div>
+          <div class="day-detail-block">
+            <strong>Visite:</strong> Duomo di Siena e Libreria Piccolomini con OPA SI Pass salta-fila. Discesa in Piazza del Campo con la Torre del Mangia.
+          </div>
+          <div class="day-detail-block">
+            <strong>Shopping tipico:</strong> Ricciarelli e panforte artigianale senese appena sfornati da <em>Nannini</em> o <em>Bini</em>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 6 -->
+      <div class="card urgent" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle" style="color: var(--red);">Giovedì 31 Dicembre &bull; 5 min auto</div>
+            <div class="card-name">Colle Alta & Cenone di San Silvestro</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Mattina:</strong> Ascensore panoramico per Colle Alta, camminamento coperto di Via delle Volte e visita al Museo del Cristallo.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pomeriggio:</strong> Riposo assoluto in alloggio a Ponelle e preparativi per il cenone.
+          </div>
+          <div class="day-detail-block">
+            <strong>Notte di Capodanno:</strong> Cenone nel centro storico di Colle (<em>Osteria del Portico</em>, <em>Bel Mi' Colle</em> o <em>Arnolfo</em>) e brindisi in piazza. <strong>Rientro in 5 minuti</strong> a casa senza toccare strade trafficate!
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 7 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Venerdì 1 Gennaio &bull; 5 - 15 min auto</div>
+            <div class="card-name">Sentierelsa & Casole d'Elsa</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Mattina:</strong> Risveglio rilassato del primo giorno dell'anno.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pomeriggio (14:00):</strong> Camminata rigenerante lungo il fiume Elsa (Sentierelsa), famoso per le acque turchesi e la Cascata del Diborrato (ingresso a 5 min da casa).
+          </div>
+          <div class="day-detail-block">
+            <strong>Tramonto:</strong> Breve giro al borgo tranquillo di Casole d'Elsa prima di una cena informale a Colle.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 8 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Sabato 2 Gennaio &bull; 30 min auto</div>
+            <div class="card-name">Volterra, Alabastro & Teatro Romano</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            <strong>Cosa vedere:</strong> Piazza dei Priori (palazzo comunale più antico di Toscana), botteghe tradizionali dell'alabastro e belvedere sul Teatro Romano.
+          </div>
+          <div class="day-detail-block">
+            <strong>Pranzo:</strong> <em>Osteria dei Poeti</em> (cinghiale e zuppe toscane).
+          </div>
+          <div class="day-detail-block">
+            <strong>Serata:</strong> Ultima cena a Colle di Val d'Elsa per salutare il borgo.
+          </div>
+        </div>
+      </div>
+
+      <!-- Giorno 9 -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle">Domenica 3 Gennaio</div>
+            <div class="card-name">Check-out & Rientro</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <div class="day-detail-block">
+            Check-out entro le ore 11:00 da Casailcambio e rientro sereno a casa.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: PRENOTAZIONI CON LINK -->
+    <div id="tab-bookings" class="tab-content">
+      <div style="margin-bottom: 12px;">
+        <h3 style="font-size: 1.05rem; color: #fff;">Prenotazioni Chiave</h3>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">Tocca ogni card per visualizzare i link ufficiali e i dettagli</p>
+      </div>
+
+      <!-- Cenone -->
+      <div class="card urgent" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle"><span class="tag tag-red">Urgente</span> &bull; 31 Dicembre</div>
+            <div class="card-name">1. Cenone San Silvestro a Colle</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <p style="margin-bottom: 8px;">A 5-7 minuti dall'alloggio: blocca il tavolo entro metà dicembre per evitare il tutto esaurito.</p>
+          <div class="links-list">
+            <div class="link-item">
+              <div>
+                <strong>Osteria del Portico</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta &bull; Tradizione senese</span>
+              </div>
+              <a href="https://www.osteriadelportico.it" target="_blank" class="btn-action">Sito Web ↗</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Bel Mi' Colle</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa &bull; Carne e primi</span>
+              </div>
+              <a href="tel:+390577922797" class="btn-phone">📞 Chiama</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Officina Cucina Popolare</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta &bull; Rustico curato</span>
+              </div>
+              <a href="https://www.officinacucinapopolare.it" target="_blank" class="btn-action">Sito Web ↗</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Ristorante Arnolfo</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">2 Stelle Michelin &bull; Notte Speciale</span>
+              </div>
+              <a href="https://www.arnolfo.com" target="_blank" class="btn-action">Prenota ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Firenze Musei -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle"><span class="tag tag-red">Alta Priorità</span> &bull; 28 Dicembre</div>
+            <div class="card-name">2. Uffizi / Accademia (Firenze)</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <p style="margin-bottom: 8px;">Se decidi di entrare nei musei principali, prenota la fascia oraria (consigliato 14:30 o 15:00) per evitare 2 ore di fila.</p>
+          <div class="links-list">
+            <div class="link-item">
+              <div>
+                <strong>B-Ticket Ufficiale Uffizi</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietteria statale senza rincari</span>
+              </div>
+              <a href="https://www.b-ticket.com/b-ticket/uffizi/" target="_blank" class="btn-action">Biglietti ↗</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Trenitalia</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Poggibonsi ⇄ Firenze SMN</span>
+              </div>
+              <a href="https://www.trenitalia.com" target="_blank" class="btn-action">Orari Treni ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Siena Duomo -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle"><span class="tag tag-gold">Consigliata</span> &bull; 30 Dicembre</div>
+            <div class="card-name">3. OPA SI Pass (Duomo Siena)</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <p style="margin-bottom: 8px;">Accesso salta-fila a Duomo, Libreria Piccolomini, Cripta e Museo dell'Opera.</p>
+          <div class="links-list">
+            <div class="link-item">
+              <div>
+                <strong>Opera Duomo Siena</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietto unico integrato</span>
+              </div>
+              <a href="https://operaduomo.siena.it/biglietti/" target="_blank" class="btn-action">Acquista ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Degustazione Cantina -->
+      <div class="card" onclick="toggleCard(this)">
+        <div class="card-trigger">
+          <div class="card-title-group">
+            <div class="card-subtitle"><span class="tag tag-gold">Da Fissare</span> &bull; 29 Dic o 2 Gen</div>
+            <div class="card-name">4. Pranzo & Cantina Vernaccia</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <p style="margin-bottom: 8px;">A 15 minuti da Ponelle, per gustare i vini toscani e pranzare affacciati sulle colline.</p>
+          <div class="links-list">
+            <div class="link-item">
+              <div>
+                <strong>Fattoria Poggio Alloro</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Degustazione e pranzo vista torri</span>
+              </div>
+              <a href="https://fattoriapoggioalloro.com" target="_blank" class="btn-action">Prenota ↗</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Tenuta Guardastelle</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Visite guidate e cantina</span>
+              </div>
+              <a href="https://www.guardastelle.com" target="_blank" class="btn-action">Sito Web ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: ALLOGGIO & LOGISTICA -->
+    <div id="tab-stay" class="tab-content">
+      <div class="stay-banner">
+        <h2>Casailcambio</h2>
+        <p style="color: var(--text-muted); font-size: 0.88rem;">Località Ponelle, 53034 Colle di Val d'Elsa (SI)</p>
+        <div class="stay-grid">
+          <div class="stay-cell">
+            <div class="label">DATE</div>
+            <div class="val">26 Dic – 3 Gen (8 notti)</div>
+          </div>
+          <div class="stay-cell">
+            <div class="label">CHECK-IN / OUT</div>
+            <div class="val">15:00 / 11:00</div>
+          </div>
+          <div class="stay-cell">
+            <div class="label">CODICE CONFERMA</div>
+            <div class="val">HM3CE4A43D</div>
+          </div>
+          <div class="stay-cell">
+            <div class="label">TELEFONO ALLOGGIO</div>
+            <div class="val"><a href="tel:+393381028564" style="color: var(--accent); text-decoration: none;">+39 338 102 8564</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="padding: 16px;">
+          <h4 style="color: #fff; margin-bottom: 8px;">🚗 Tempi di Spostamento da Ponelle</h4>
+          <ul style="font-size: 0.85rem; color: #cbd5e1; list-style: none; display: flex; flex-direction: column; gap: 8px;">
+            <li>📍 <strong>Colle Bassa (Coop & Servizi):</strong> 3 km (~5 min)</li>
+            <li>📍 <strong>Colle Alta (Centro Storico):</strong> 4 km (~7 min o ascensore)</li>
+            <li>📍 <strong>Stazione di Poggibonsi:</strong> 8 km (~10-12 min)</li>
+            <li>📍 <strong>Sentierelsa (Parco Fluviale):</strong> 3.5 km (~6 min)</li>
+            <li>📍 <strong>Monteriggioni:</strong> 13 km (~14 min)</li>
+            <li>📍 <strong>San Gimignano:</strong> 15 km (~18 min)</li>
+            <li>📍 <strong>Siena:</strong> 25 km (~22 min di superstrada)</li>
+            <li>📍 <strong>Volterra:</strong> 28 km (~30 min panoramica)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="bottom-nav">
+    <button class="nav-btn active" onclick="switchTab('itinerary', this)">
+      <span class="nav-icon">🗓️</span>
+      <span>Itinerario</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('bookings', this)">
+      <span class="nav-icon">📌</span>
+      <span>Prenotazioni</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('stay', this)">
+      <span class="nav-icon">🏡</span>
+      <span>Alloggio</span>
+    </button>
+  </nav>
+
+  <script>
+    // Tab Switching
+    function switchTab(tabName, btn) {
+      document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + tabName).classList.add('active');
+      btn.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Collapsible Card Toggle
+    function toggleCard(card) {
+      card.classList.toggle('open');
+    }
+
+    // Register Service Worker for PWA
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
