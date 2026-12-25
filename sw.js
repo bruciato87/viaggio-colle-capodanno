@@ -1,4 +1,4 @@
-const CACHE_NAME = 'viaggio-colle-v4';
+const CACHE_NAME = 'viaggio-colle-v5';
 const ASSETS = [
   './index.html',
   './manifest.json',
