@@ -338,7 +338,7 @@
       <div class="brand">Val d'Elsa <span>2026</span></div>
       <div style="display: flex; gap: 8px; align-items: center;">
         <button onclick="forceRefresh()" style="background: rgba(255,255,255,0.08); border: 1px solid var(--card-border); color: #cbd5e1; padding: 5px 8px; border-radius: 8px; font-size: 0.72rem; cursor: pointer;">🔄 Aggiorna</button>
-        <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+53034+Colle+di+Val+d'Elsa+SI" target="_blank" class="stay-pill">📍 Maps Casa</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+53034+Colle+di+Val+d'Elsa+SI" target="_blank" rel="noopener noreferrer" class="stay-pill">📍 Maps Casa</a>
       </div>
     </div>
 
@@ -349,7 +349,7 @@
         <span style="font-size: 0.75rem; color: var(--text-muted);">Tocca per fasce orarie e ritmi</span>
       </div>
       <div class="sun-banner">
-        A fine dicembre in Toscana il sole tramonta verso le <strong>16:45</strong>: le tappe all'aperto sono programmate tra le <strong>10:00 e le 16:30</strong>.
+        A fine dicembre in Toscana il sole tramonta verso le <strong>16:45</strong>. Dal 27/12 il programma è in <strong>modalità dinamica anti-noia</strong>: tappe brevi (45 min-2h), 2-3 scenari diversi al giorno, spostamenti brevi in auto e niente musei lenti obbligatori.
       </div>
 
       <!-- Giorno 1 -->
@@ -382,10 +382,10 @@
             </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Alloggio (Ponelle)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Conad+Via+Masson+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🛒 Conad (Aperto 26 Dic)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Trattoria Paradisi</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+del+Cambio+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🍽️ Trattoria del Cambio</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🗺️ Alloggio (Ponelle)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Conad+Via+Masson+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🛒 Conad (Aperto 26 Dic)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Trattoria Paradisi</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+del+Cambio+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Trattoria del Cambio</a>
           </div>
         </div>
       </div>
@@ -394,136 +394,146 @@
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-green">Rilassato ~4h30</span> &bull; Domenica 27 Dicembre &bull; 14 min auto</div>
-            <div class="card-name">Monteriggioni & Abbadia a Isola</div>
+            <div class="card-subtitle"><span class="tag tag-blue">Dinamico ~6h</span> &bull; Domenica 27 Dicembre &bull; 3 tappe brevi (15-30 min)</div>
+            <div class="card-name">Monteriggioni, Chianti & Parco Sculture</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Rilassato</strong> (giornata leggera) &bull; ~4h30-5h fuori &bull; Extra opzionale nel pomeriggio</div>
+          <div class="pace-bar">Ritmo: <strong>Dinamico anti-noia</strong> &bull; 3 scenari diversi (borgo medievale + Chianti + bosco d'arte contemporanea)</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">10:00-10:15 (15 min auto)</div>
-              <div class="slot-text">Arrivo al <strong>Parcheggio Castello</strong> di Monteriggioni.</div>
+              <div class="slot-time">09:45-10:45 (~45 min)</div>
+              <div class="slot-text"><strong>Monteriggioni Sprint</strong> (14 min auto, <strong>Parcheggio Castello</strong>): Piazza Roma e <strong>camminamento sulle mura lato sud</strong> (aperto 10:00-13:00). <em>Sosta lampo opzionale di 15 min ad Abbadia a Isola passando in auto.</em></div>
             </div>
             <div>
-              <div class="slot-time">10:15-12:15 (~2h)</div>
-              <div class="slot-text"><strong>Borgo e Mura di Monteriggioni:</strong> giro di Piazza Roma, Pieve di Santa Maria Assunta, <strong>camminamento sulle mura (lato sud)</strong> e percorso <em>Monteriggioni in Arme</em> (aperti <strong>10:00-13:00 / 14:00-16:30</strong>).</div>
+              <div class="slot-time">11:10-12:15 (~1h)</div>
+              <div class="slot-text"><strong>Castellina in Chianti</strong> (20 min auto): passeggiata nella <strong>Via delle Volte</strong> coperta e affaccio panoramico dalla Rocca.</div>
             </div>
             <div>
               <div class="slot-time">12:30-14:00 (~1h30)</div>
-              <div class="slot-text"><strong>Pranzo al Bar dell'Orso</strong> (5 min in auto ai piedi del borgo, aperto la domenica; pici al cinghiale, ribollita, tagliate ~20-25€).</div>
+              <div class="slot-text"><strong>Pranzo tipico a prezzi onesti</strong> (chiamare per tavolo la domenica): <em>Antica Trattoria La Torre</em> (Piazza del Comune, Castellina, 12:00-14:30, tel. <a href="tel:+390577740236" class="btn-phone">+39 0577 740236</a>), oppure <em>Osteria Le Panzanelle</em> (Loc. Lucarelli / Radda, primi ~11€, secondi ~14-15€, tel. <a href="tel:+390577733511" class="btn-phone">+39 0577 733511</a>), oppure <em>Bar dell'Orso</em> (ai piedi di Monteriggioni, ~20-25€, aperto la domenica, tel. <a href="tel:+390577304220" class="btn-phone">+39 0577 304220</a>).</div>
             </div>
             <div>
-              <div class="slot-time">14:15-15:30 (~1h15)</div>
-              <div class="slot-text"><strong>Abbadia a Isola:</strong> chiesa romanica dell'XI sec., chiostro e <strong>MaM (Museo Archeologico di Monteriggioni)</strong>, aperto <strong>14:00-16:30</strong>.</div>
+              <div class="slot-time">14:30-15:45 (~1h15)</div>
+              <div class="slot-text"><strong>Parco Sculture del Chianti (Pievasciata)</strong> (~30 min auto): <strong>riapre proprio il 27 dicembre</strong> (27 dic-6 gen <strong>10:00-16:00</strong>, ultimo ingresso 15:00, <strong>€10 intero</strong>, tel./WhatsApp <a href="tel:+390577357151" class="btn-phone">+39 0577 357151</a>, prenotazione consigliata in inverno). Bosco di lecci con installazioni d'arte contemporanea e labirinto di vetro: rompe completamente la monotonia dei borghi. Rientro a Ponelle ~30 min prima del buio.</div>
             </div>
           </div>
           <div class="tip-box">
-            <strong>Se avanza tempo (15:45-16:45):</strong> breve deviazione a <strong>Castellina in Chianti</strong> (~18 min auto) per la caratteristica Via delle Volte coperta prima del tramonto, oppure rientro comodo in casa. <em>Spaccio Salcis chiuso la domenica: recuperabile mercoledì andando a Siena.</em>
+            <strong>Se finite in anticipo prima delle 14:30:</strong> deviazione panoramica di 20 min a <strong>Radda in Chianti</strong> lungo strada. <em>Spaccio Salcis chiuso la domenica (recuperabile mercoledì andando a Siena).</em>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-park">🅿️ Parcheggio Castello</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" class="btn-maps">🐻 Bar dell'Orso</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Abbadia+a+Isola+Museo+Archeologico+Monteriggioni" target="_blank" class="btn-maps">🏛️ Abbadia a Isola / MaM</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Castellina+in+Chianti+Via+delle+Volte" target="_blank" class="btn-maps">🗺️ Castellina in Chianti</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Parcheggio Castello</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Castellina+in+Chianti+Via+delle+Volte" target="_blank" rel="noopener noreferrer" class="btn-maps">🗺️ Castellina Via delle Volte</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+La+Torre+Castellina+in+Chianti" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Trattoria La Torre</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Le+Panzanelle+Radda+in+Chianti" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria Le Panzanelle</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" rel="noopener noreferrer" class="btn-maps">🐻 Bar dell'Orso</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parco+Sculture+del+Chianti+Pievasciata" target="_blank" rel="noopener noreferrer" class="btn-maps">🌳 Parco Sculture Chianti</a>
           </div>
         </div>
       </div>
 
-      <!-- Giorno 3: Invertito con San Gimignano -->
+      <!-- Giorno 3 -->
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-gold">Bilanciato ~6h</span> &bull; Lunedì 28 Dicembre &bull; 18 min auto</div>
-            <div class="card-name">San Gimignano & Fattoria</div>
+            <div class="card-subtitle"><span class="tag tag-blue">Dinamico ~6h</span> &bull; Lunedì 28 Dicembre &bull; 3 tappe (15-20 min)</div>
+            <div class="card-name">San Gimignano, Certaldo in Funicolare & Semifonte</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Bilanciato</strong> &bull; ~6h fuori &bull; Tutto aperto il lunedì</div>
+          <div class="pace-bar">Ritmo: <strong>Dinamico anti-noia</strong> &bull; Tutto aperto il lunedì &bull; 3 tappe a 15-20 min tra loro</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">09:45-10:05 (20 min auto)</div>
-              <div class="slot-text">Arrivo al <strong>Parcheggio 1 Giubileo</strong> e ingresso da Porta San Giovanni.</div>
+              <div class="slot-time">09:45-11:45 (~1h45-2h)</div>
+              <div class="slot-text"><strong>San Gimignano Sprint</strong> (18 min auto, <strong>Parcheggio 1 Giubileo</strong>): Porta San Giovanni, Piazza della Cisterna + gelato da <em>Dondoli</em> (10:00-13:00), salita rapida alla <strong>Torre Grossa</strong> (~35 min, 10:30-18:30, €10; oppure <em>San Gimignano Pass €15</em> se interessa anche il Duomo 10:00-17:00) e vista panoramica lampo dalla <strong>Rocca di Montestaffoli</strong> (~20 min).</div>
             </div>
             <div>
-              <div class="slot-time">10:15-12:30 (~2h15)</div>
-              <div class="slot-text"><strong>Centro storico a piedi:</strong> <strong>Piazza della Cisterna</strong> + gelato da <em>Dondoli</em> (10:00-13:00 / 14:00-18:00), <strong>Duomo / Collegiata</strong> (affreschi del '300, ~35 min, 10:00-17:00, €5), <strong>Palazzo Comunale e Torre Grossa</strong> (54 m, ~45 min, 10:30-18:30, €10; oppure <strong>San Gimignano Pass €15</strong> valido 3 giorni).</div>
+              <div class="slot-time">12:05-13:45 (~1h30)</div>
+              <div class="slot-text"><strong>Pranzo</strong> (15-20 min auto tra San Gimignano e Certaldo): a <strong>Certaldo Alto</strong> da <em>Osteria da Chichibio</em> (Via Boccaccio, aperta lunedì <strong>12:00-15:00</strong>, ~20-30€, tel. <a href="tel:+390571652504" class="btn-phone">+39 0571 652504</a>, chiamare prima), oppure a <strong>San Gimignano</strong> da <em>Osteria del Carcere</em> (12:30-15:00) o <em>Fattoria Poggio Alloro</em> (prenotazione obbligatoria <a href="tel:+390577950153" class="btn-phone">+39 0577 950153</a>).</div>
             </div>
             <div>
-              <div class="slot-time">12:45-14:45 (~1h30-2h)</div>
-              <div class="slot-text"><strong>Pranzo:</strong> <em>Fattoria Poggio Alloro</em> (~10 min in auto, <strong>prenotazione obbligatoria</strong> in inverno: <a href="tel:+390577950153" class="btn-phone">0577 950153</a> / <a href="tel:+393455307767" class="btn-phone">345 5307767</a>) oppure in centro all'<em>Osteria del Carcere</em> (<strong>12:30-15:00</strong>) per non riprendere l'auto.</div>
+              <div class="slot-time">14:00-15:30 (~1h30)</div>
+              <div class="slot-text"><strong>Certaldo Alto con la Funicolare:</strong> parcheggio in <strong>Piazza Boccaccio</strong> (€1/h prime 2h, oppure gratis in <em>Piazza dei Macelli</em>) e salita con la <strong>funicolare storica</strong> (attiva lunedì <strong>07:30-19:30</strong>, ogni 15 min, <strong>€1,50 A/R</strong>). Borgo in mattoni rossi completamente diverso da San Gimignano: <strong>Palazzo Pretorio e Casa di Boccaccio sono APERTI il lunedì</strong> (10:00-13:00 / <strong>14:30-16:30</strong>, biglietteria fino alle 15:30; conservando il biglietto della funicolare c'è riduzione).</div>
             </div>
             <div>
-              <div class="slot-time">15:00-16:15 (~1h15)</div>
-              <div class="slot-text"><strong>Rocca di Montestaffoli</strong> (vista sulle torri con luce del tardo pomeriggio, parco ed enoteca Vernaccia 14:00-18:00) e passeggiata di rientro lungo Via San Matteo. Rientro a casa verso le 16:45.</div>
+              <div class="slot-time">15:45-16:20 (~25 min)</div>
+              <div class="slot-text"><strong>Sosta lampo al tramonto: Cappella di San Michele Arcangelo a Semifonte</strong> (12 min auto verso Barberino Val d'Elsa / Petrognano): riproduzione in scala 1:8 della Cupola del Brunelleschi isolata sui vigneti, accesso esterno sempre libero e vista a 360° (interno chiuso in inverno). Rientro a Ponelle ~25 min.</div>
             </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" class="btn-park">🅿️ Parcheggio 1 Giubileo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Cisterna+San+Gimignano" target="_blank" class="btn-maps">🗺️ Piazza della Cisterna</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Torre+Grossa+San+Gimignano" target="_blank" class="btn-maps">🗼 Duomo / Torre Grossa</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps">🍷 Fattoria Poggio Alloro</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+del+Carcere+San+Gimignano" target="_blank" class="btn-maps">🍽️ Osteria del Carcere</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Rocca+di+Montestaffoli+San+Gimignano" target="_blank" class="btn-maps">🏰 Rocca di Montestaffoli</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ P1 Giubileo (S. Gim.)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Torre+Grossa+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-maps">🗼 Torre Grossa</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+del+Carcere+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria del Carcere</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Boccaccio+Certaldo" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ P.za Boccaccio (Funicolare)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+da+Chichibio+Certaldo+Alto" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria da Chichibio</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Palazzo+Pretorio+Certaldo+Alto" target="_blank" rel="noopener noreferrer" class="btn-maps">🏰 Palazzo Pretorio</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cappella+di+San+Michele+Arcangelo+Semifonte+Barberino+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">⛪ Cappella Semifonte</a>
           </div>
         </div>
       </div>
 
-      <!-- Giorno 4: Invertito con Firenze -->
+      <!-- Giorno 4 -->
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-gold">Pieno ~8h</span> &bull; Martedì 29 Dicembre &bull; ~50 min auto</div>
-            <div class="card-name">Firenze in Auto (Parcheggio Fuori ZTL)</div>
+            <div class="card-subtitle"><span class="tag tag-gold">Dinamico ~7h30</span> &bull; Martedì 29 Dicembre &bull; ~50 min auto</div>
+            <div class="card-name">Firenze Sprint in Auto (Zero Code + San Miniato)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Pieno</strong> (~50 min auto via RA3) &bull; Parcheggio fuori ZTL + al massimo 1 museo</div>
+          <div class="pace-bar">Ritmo: <strong>Sprint in auto fuori ZTL</strong> &bull; Tappe ad alto impatto senza code infinite nei musei</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">08:45-10:00 (~1h15)</div>
-              <div class="slot-text"><strong>Auto via RA3 (Autopalio) + parcheggio a pagamento fuori ZTL</strong> (due opzioni consigliate):
+              <div class="slot-time">08:45-09:55 (~1h10)</div>
+              <div class="slot-text"><strong>Auto via RA3 (Autopalio) + Parcheggio a pagamento fuori ZTL</strong> (due opzioni consigliate):
                 <ul>
-                  <li><strong>Villa Costanza (consigliata, zero traffico urbano):</strong> svincolo dedicato direttamente in A1 dopo Firenze Impruneta (~45 min da Ponelle). Tariffa <strong>€5,00</strong> (4-10h; €7,00 fino a 24h, nessuna prenotazione) + <strong>Tramvia T1</strong> dal parcheggio a <em>Alamanni Stazione SMN</em> in <strong>~22 min</strong> (ogni 6-8 min, €2,00 a corsa).</li>
-                  <li><strong>Oltrarno - La Calza (senza tram, a piedi):</strong> Piazza della Calza / Porta Romana (~50-55 min da Ponelle via Via Senese), appena fuori ZTL (attenzione a non entrare nei varchi Oltrarno). Tariffa <strong>~€3,00/h</strong> (H24, nessuna prenotazione); <strong>15-20 min a piedi</strong> lungo Via Romana e Palazzo Pitti fino a Ponte Vecchio.</li>
+                  <li><strong>Villa Costanza (consigliata, zero traffico urbano):</strong> svincolo dedicato in A1 dopo Firenze Impruneta (~45 min da Ponelle). Tariffa <strong>€5,00</strong> (4-10h; €7,00 fino a 24h, nessuna prenotazione) + <strong>Tramvia T1</strong> fino a <em>Alamanni Stazione SMN</em> in <strong>~22 min</strong> (ogni 6-8 min, €2,00 a corsa).</li>
+                  <li><strong>Oltrarno - La Calza (senza tram, a piedi):</strong> Piazza della Calza / Porta Romana (~50-55 min da Ponelle via Via Senese), fuori ZTL (attenzione ai varchi Oltrarno). Tariffa <strong>~€3,00/h</strong> (H24, nessuna prenotazione); <strong>15-20 min a piedi</strong> lungo Via Romana e Palazzo Pitti fino a Ponte Vecchio.</li>
                 </ul>
-                <em>Nota: evitare il parcheggio Stazione SMN per soste lunghe (€4/h prime 2h poi €6/h); alternativa coperta sui viali: <strong>Fortezza Fiera</strong> (€20/24h). Spostata al martedì perché Uffizi e Accademia sono chiusi il lunedì.</em>
+                <em>Nota: evitare il parcheggio Stazione SMN per soste lunghe (€4/h prime 2h poi €6/h); alternativa coperta sui viali: <strong>Fortezza Fiera</strong> (€20/24h).</em>
               </div>
             </div>
             <div>
               <div class="slot-time">10:00-12:00 (~2h)</div>
-              <div class="slot-text"><strong>Centro storico a piedi:</strong> <strong>Piazza del Duomo</strong> (esterni Cattedrale, Battistero, Campanile), Piazza della Repubblica, <strong>Piazza della Signoria</strong> e <strong>Ponte Vecchio</strong>. <em>Se parcheggi a La Calza, parti in ordine inverso: Palazzo Pitti → Ponte Vecchio → Signoria → Duomo → San Lorenzo.</em></div>
+              <div class="slot-text"><strong>Giro rapido ad alta densità:</strong> <strong>Officina Profumo-Farmaceutica di Santa Maria Novella</strong> (Via della Scala 16, aperta <strong>09:30-20:00</strong>, <strong>gratuita</strong>, ~20 min: farmacia monumentale del '600 scenografica e veloce) &rarr; <strong>Piazza del Duomo</strong> (esterni) &rarr; <strong>Piazza della Signoria</strong> &rarr; <strong>Ponte Vecchio</strong> &rarr; scorci di <strong>Oltrarno / Santo Spirito</strong>. <em>Con parcheggio a La Calza, percorso inverso.</em></div>
             </div>
             <div>
-              <div class="slot-time">12:00-13:45 (~1h45, inclusa fila)</div>
-              <div class="slot-text"><strong>Pranzo tipico</strong> zona San Lorenzo: <em>Trattoria Mario</em> o <em>Trattoria Sergio Gozzi</em> (<strong>solo pranzo 12:00-15:00/15:30</strong>, senza prenotazione: arrivare alle 12:00 riduce l'attesa). <em>Per risparmiare 1h: schiacciata al volo.</em></div>
-            </div>
-            <div>
-              <div class="slot-time">14:15-16:45 (~2h30)</div>
-              <div class="slot-text"><strong>Scegli UNA sola opzione</strong> (fare tutto è troppo):
+              <div class="slot-time">12:00-13:15 (~1h15)</div>
+              <div class="slot-text"><strong>Pranzo senza perdere 2h in fila:</strong>
                 <ul>
-                  <li><strong>Opzione A:</strong> <strong>Galleria degli Uffizi</strong> (<strong>2h30-3h</strong>, prenotazione online obbligatoria).</li>
-                  <li><strong>Opzione B (più leggera):</strong> <strong>Galleria dell'Accademia</strong> per il David (<strong>1h-1h30</strong>, prenotazione obbligatoria) + passeggiata in <strong>Oltrarno / Santo Spirito</strong> (~1h).</li>
-                  <li><strong>Opzione C (zero musei):</strong> <strong>Oltrarno</strong> (botteghe, Santo Spirito) + tramonto al <strong>Piazzale Michelangelo</strong> (~16:45).</li>
+                  <li><strong>Opzione Sprint (zero fila):</strong> <strong>Mercato Centrale Firenze</strong> (San Lorenzo, aperto <strong>09:00-23:00</strong>): banchi artigianali, lampredotto, primi freschi e taglieri al 1° piano, vivace, vario e immediato.</li>
+                  <li><strong>Opzione Trattoria:</strong> <em>Trattoria Mario</em> o <em>Sergio Gozzi</em> (solo pranzo 12:00-15:00/15:30: arrivare alle 12:00 spaccate per evitare attese lunghe).</li>
                 </ul>
               </div>
             </div>
             <div>
-              <div class="slot-time">17:00-18:15 (~1h15)</div>
-              <div class="slot-text">Rientro al parcheggio (Tramvia T1 da SMN o a piedi verso La Calza) e ritorno in auto via RA3 verso Ponelle (~45-50 min).</div>
+              <div class="slot-time">13:30-15:15 (~1h30-1h45)</div>
+              <div class="slot-text"><strong>Al massimo 1 visita breve d'impatto</strong> (niente maratone da 3h):
+                <ul>
+                  <li><strong>Consigliata per chi visita veloce:</strong> <strong>Galleria dell'Accademia</strong> per il David (~45-60 min, prenotazione online) oppure <strong>Palazzo Vecchio</strong> (sale storiche + torre panoramica, ~1h, molto più dinamico).</li>
+                  <li><strong>Solo se amate la pittura:</strong> <strong>Uffizi</strong> in modalità mirata (2h-2h30 max, prenotazione obbligatoria).</li>
+                  <li><strong>Zero musei:</strong> botteghe dell'Oltrarno e salita verso le colline panoramiche.</li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <div class="slot-time">15:45-16:45 (~1h, tramonto)</div>
+              <div class="slot-text"><strong>Piazzale Michelangelo + Basilica di San Miniato al Monte</strong> (5-10 min a piedi sopra il piazzale; basilica aperta <strong>15:30-19:00</strong>, ingresso libero, vista migliore di Firenze). <em>Nota auto:</em> se avete parcheggiato a <strong>La Calza</strong>, potete riprendere l'auto verso le 15:30 e parcheggiare a <strong>Piazzale Michelangelo</strong> (fuori ZTL diurna, €1 prima ora / €2 successive; non salire in auto fino alla chiesa per evitare divieti/area pedonale), poi scendere dritti verso la RA3 e tornare a Ponelle (~45-50 min).</div>
             </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" class="btn-park">🅿️ Parcheggio Villa Costanza (A1 + T1)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" class="btn-park">🅿️ Parcheggio Oltrarno - La Calza</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Fortezza+Fiera+Firenze" target="_blank" class="btn-park">🅿️ Parcheggio Fortezza Fiera</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Mario+Firenze" target="_blank" class="btn-maps">🍽️ Trattoria Mario</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Sergio+Gozzi+Firenze" target="_blank" class="btn-maps">🍽️ Trattoria Sergio Gozzi</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Galleria+degli+Uffizi+Firenze" target="_blank" class="btn-maps">🖼️ Uffizi</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Galleria+dell'Accademia+Firenze" target="_blank" class="btn-maps">🗿 Accademia</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Villa Costanza (A1+T1)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Oltrarno - La Calza</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Fortezza+Fiera+Firenze" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Fortezza Fiera</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Officina+Profumo+Farmaceutica+di+Santa+Maria+Novella+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🧪 Officina SMN (Gratis)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mercato+Centrale+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🍝 Mercato Centrale</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Mario+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Trattoria Mario</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Galleria+dell'Accademia+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🗿 Accademia</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazzale+Michelangelo+Firenze" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ P.le Michelangelo</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Miniato+al+Monte+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">⛪ San Miniato al Monte</a>
           </div>
         </div>
       </div>
@@ -532,47 +542,44 @@
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-gold">Bilanciato ~6h30</span> &bull; Mercoledì 30 Dicembre &bull; 22 min auto</div>
-            <div class="card-name">Siena, Duomo & Piazza del Campo</div>
+            <div class="card-subtitle"><span class="tag tag-blue">Dinamico ~6h30</span> &bull; Mercoledì 30 Dicembre &bull; Siena + Crete Senesi</div>
+            <div class="card-name">Siena Sprint & Crete Senesi (Monte Oliveto)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Bilanciato-Pieno</strong> &bull; ~6h30 fuori &bull; Duomo al mattino per meno coda al Facciatone</div>
+          <div class="pace-bar">Ritmo: <strong>Dinamico anti-noia</strong> &bull; Città d'arte al mattino + road trip panoramico nel pomeriggio</div>
           <div class="timeline">
             <div>
               <div class="slot-time">09:30-10:00 (25 min + scale mobili)</div>
-              <div class="slot-text">Arrivo al <strong>Parcheggio Santa Caterina</strong> e risalita in scale mobili fino al Duomo. <em>Facoltativo lungo strada: Spaccio Salcis a Monteriggioni (aperto 09:00-19:30).</em></div>
+              <div class="slot-text">Arrivo al <strong>Parcheggio Santa Caterina</strong> (Siena). <em>Sosta veloce opzionale andando/tornando: <strong>Spaccio Salcis</strong> a Monteriggioni (aperto 09:00-19:30).</em></div>
             </div>
             <div>
               <div class="slot-time">10:00-12:15 (~2h15)</div>
-              <div class="slot-text"><strong>Complesso del Duomo (OPA SI Pass, €14):</strong> aperto 10:00-19:00 (ultimo ingresso 18:30). Include Cattedrale e Libreria Piccolomini (~45 min), Cripta e Battistero (~30 min), Museo dell'Opera + salita al <strong>Facciatone</strong> (~45 min inclusa breve attesa).</div>
+              <div class="slot-text"><strong>Siena concentrata:</strong> <strong>Duomo, Libreria Piccolomini e Facciatone</strong> con <em>OPA SI Pass</em> (€14 inverno, aperto 10:00-19:00: a passo veloce ~1h30 per i punti forti senza forzare ogni sala) + <strong>Piazza del Campo</strong> e scorcio su <strong>Palazzo Pubblico</strong> (~45 min; <em>Torre del Mangia</em> 400 gradini ~30 min solo se volete, ultimo ingresso 15:15).</div>
             </div>
             <div>
-              <div class="slot-time">12:30-14:00 (~1h30)</div>
-              <div class="slot-text"><strong>Pranzo:</strong> <em>Osteria Nonna Gina</em> (Pian dei Mantellini 2, aperta <strong>12:30-14:30</strong>) oppure <em>Osteria Il Grattacielo</em> (<strong>12:00-15:30</strong>, piccolissima: verificare apertura festiva).</div>
+              <div class="slot-time">12:15-13:45 (~1h30)</div>
+              <div class="slot-text"><strong>Pranzo tipico:</strong> <em>Osteria Nonna Gina</em> (Pian dei Mantellini 2, 12:30-14:30) o <em>Osteria Il Grattacielo</em> (12:00-15:30, verificare apertura festiva) + dolce al volo da <em>Nannini</em> o <em>Pasticceria Bini</em>.</div>
             </div>
             <div>
-              <div class="slot-time">14:15-16:30 (~2h15)</div>
-              <div class="slot-text"><strong>Piazza del Campo</strong> e scelta tra:
+              <div class="slot-time">14:00-16:30 (~2h30)</div>
+              <div class="slot-text"><strong>Cambio totale di scenario, scegli tra:</strong>
                 <ul>
-                  <li><strong>Con interni:</strong> <strong>Palazzo Pubblico / Museo Civico</strong> (~1h, aperto fino alle 18:00, ultimo ingresso 17:15) e/o <strong>Torre del Mangia</strong> (400 gradini, max 30 min, <strong>ultimo ingresso 15:15</strong>, biglietto solo in loco).</li>
-                  <li><strong>Più rilassata:</strong> passeggiata tra Via di Città e Banchi di Sopra + dolci tipici da <em>Pasticceria Bini</em> (riapre ~16:30) o <em>Nannini</em>.</li>
+                  <li><strong>Opzione A (Paesaggi lunari + Abbazia):</strong> guida panoramica sulle <strong>Crete Senesi (SP438 Lauretana)</strong> (~40-45 min da Siena con soste foto veloci) fino all'<strong>Abbazia di Monte Oliveto Maggiore</strong> (aperta mercoledì <strong>14:30-16:40</strong>, tel. <a href="tel:+390577707258" class="btn-phone">+39 0577 707258</a>, chiostro affrescato da Signorelli e Sodoma tra i cipressi, visita agile ~45-60 min). Rientro verso Ponelle ~55 min.</li>
+                  <li><strong>Opzione B (Se preferite già le terme):</strong> <strong>Terme Antica Querciolaia</strong> a Rapolano Terme (~25-30 min da Siena, piscine calde fino alle 20:00, pomeridiano €21, tel. <a href="tel:+390577724091" class="btn-phone">+39 0577 724091</a>).</li>
                 </ul>
               </div>
             </div>
-            <div>
-              <div class="slot-time">16:45-17:15</div>
-              <div class="slot-text">Rientro comodo a Casailcambio.</div>
-            </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Santa+Caterina+Siena" target="_blank" class="btn-park">🅿️ Parcheggio Santa Caterina</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Siena" target="_blank" class="btn-maps">⛪ Duomo di Siena</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Nonna+Gina+Siena" target="_blank" class="btn-maps">🍽️ Osteria Nonna Gina</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Il+Grattacielo+Siena" target="_blank" class="btn-maps">🍽️ Osteria Il Grattacielo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Palazzo+Pubblico+Siena" target="_blank" class="btn-maps">🗺️ Campo / Palazzo Pubblico</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Salcis+Monteriggioni" target="_blank" class="btn-maps">🧀 Spaccio Salcis</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Santa+Caterina+Siena" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Parcheggio S. Caterina</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Siena" target="_blank" rel="noopener noreferrer" class="btn-maps">⛪ Duomo di Siena</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Nonna+Gina+Siena" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria Nonna Gina</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Il+Grattacielo+Siena" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria Il Grattacielo</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Strada+Panoramica+Crete+Senesi+SP438+Asciano" target="_blank" rel="noopener noreferrer" class="btn-maps">🌄 Crete Senesi (SP438)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+Monte+Oliveto+Maggiore+Asciano" target="_blank" rel="noopener noreferrer" class="btn-maps">🏛️ Monte Oliveto Maggiore</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Salcis+Monteriggioni" target="_blank" rel="noopener noreferrer" class="btn-maps">🧀 Spaccio Salcis</a>
           </div>
         </div>
       </div>
@@ -581,41 +588,48 @@
       <div class="card highlight">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle" style="color: var(--accent);"><span class="tag tag-green">Prenotato ✓</span> <span class="tag tag-green">Rilassato ~3h30 + cena</span> &bull; Giovedì 31 Dicembre</div>
-            <div class="card-name">Colle Alta & Capodanno a L'Angolo di Sapia</div>
+            <div class="card-subtitle" style="color: var(--accent);"><span class="tag tag-green">Prenotato ✓</span> <span class="tag tag-blue">Dinamico + Sera Relax</span> &bull; Giovedì 31 Dicembre</div>
+            <div class="card-name">San Galgano (Spada nella Roccia), Colle Alta & Capodanno</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Rilassato</strong> &bull; ~3h30 di visite + riposo pomeridiano prima del cenone</div>
+          <div class="pace-bar">Ritmo: <strong>Mattina "wow" + pomeriggio corto + riposo prima di cena</strong> &bull; Rientro in casa entro le 16:15</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">10:30-12:30 (~2h)</div>
-              <div class="slot-text"><strong>Passeggiata a Colle Alta:</strong> parcheggio al <strong>Torrione</strong> (Viale della Rimembranza 15) o a <strong>Bacìo</strong> (Via Dietro le Mura), fuori dalla <strong>ZTL attiva 24h</strong> di Porta Palazzo Campana <em>(ascensore del Baluardo fuori servizio)</em>. Percorso a piedi: <strong>Porta Nuova</strong>, <strong>Via del Castello</strong>, Casa-Torre di Arnolfo di Cambio, Piazza Duomo/Concattedrale, <strong>Palazzo Campana</strong>, terrazza del <strong>Baluardo</strong> e camminamento coperto di <strong>Via delle Volte</strong>. <em>Nota: Museo San Pietro chiuso il giovedì.</em></div>
+              <div class="slot-time">09:30-10:15 (~40-45 min auto via SP541)</div>
+              <div class="slot-text">Arrivo all'<strong>Abbazia di San Galgano</strong> (Chiusdino).</div>
             </div>
             <div>
-              <div class="slot-time">12:30-14:00</div>
-              <div class="slot-text">Pranzo leggero in casa o a Colle Bassa.</div>
+              <div class="slot-time">10:15-11:30 (~1h15)</div>
+              <div class="slot-text"><strong>Abbazia senza tetto + Eremo di Montesiepi (la vera Spada nella Roccia):</strong> tappa fulminea ma spettacolare, zero noia. Aperta nel periodo natalizio (26 dic-7 gen) <strong>09:00-18:00</strong> (<strong>€8 intero</strong> Abbazia + 1 museo; Eremo di Montesiepi accesso libero; tel. <a href="tel:+390577049312" class="btn-phone">+39 0577 049312</a> per conferma orario di San Silvestro).</div>
             </div>
             <div>
-              <div class="slot-time">14:00-15:15 (~1h, opzionale)</div>
-              <div class="slot-text"><strong>Museo del Cristallo</strong> a Colle Bassa (di giovedì apre alle <strong>14:00</strong>; chiamare l'Ufficio Turistico <a href="tel:+390577912776" class="btn-phone">0577 912776</a> per verificare eventuale chiusura anticipata di San Silvestro).</div>
+              <div class="slot-time">11:45-13:30 (~1h45)</div>
+              <div class="slot-text"><strong>Pranzo rustico</strong> a 2-10 min dall'abbazia (chiamare per conferma 31/12): <em>Ristorante Antico Tempio</em> proprio a San Galgano (aperto giovedì 12:30-14:30, tel. <a href="tel:+390577756366" class="btn-phone">+39 0577 756366</a>) oppure <em>Il Minestraio</em> nel borgo di Chiusdino (aperto giovedì 12:30-14:00, tel. <a href="tel:+390577751143" class="btn-phone">+39 0577 751143</a>). In alternativa rientro a Colle (~40 min) per pranzo leggero in casa.</div>
             </div>
             <div>
-              <div class="slot-time">15:30-19:30</div>
-              <div class="slot-text">Riposo e preparazione a Casailcambio.</div>
+              <div class="slot-time">14:30-16:00 (~1h15)</div>
+              <div class="slot-text"><strong>Colle Alta Sprint:</strong> parcheggio fuori dalla <strong>ZTL attiva 24h</strong> di Porta Palazzo Campana al <strong>Torrione</strong> (Viale della Rimembranza 15) o a <strong>Bacìo</strong> (Via Dietro le Mura) <em>(ascensore del Baluardo fuori servizio)</em>. Giro veloce completo (~45-60 min): Porta Nuova, Via del Castello, Casa-Torre Arnolfo, Piazza Duomo, Palazzo Campana, Baluardo e <strong>Via delle Volte</strong>. <em>Opzionale se aperto il 31 pomeriggio: Museo del Cristallo a Colle Bassa dalle 14:00 (verificare chiusura anticipata San Silvestro al <a href="tel:+390577912776" class="btn-phone">+39 0577 912776</a>).</em></div>
             </div>
             <div>
-              <div class="slot-time">Sera (PRENOTATO)</div>
-              <div class="slot-text"><strong>Cena di San Silvestro</strong> a <strong>Osteria L'Angolo di Sapia</strong> (Via del Castello, Colle Alta, tel. <a href="tel:+390577891261" class="btn-phone">+39 0577 891261</a>), brindisi in piazza e rientro a Ponelle in 5 minuti.</div>
+              <div class="slot-time">16:15-19:30</div>
+              <div class="slot-text">Doccia, riposo e preparazione a Casailcambio (zero stress).</div>
+            </div>
+            <div>
+              <div class="slot-time">Sera (PRENOTATO ✓)</div>
+              <div class="slot-text"><strong>Cena di San Silvestro a Osteria L'Angolo di Sapia</strong> (Via del Castello, Colle Alta, tel. <a href="tel:+390577891261" class="btn-phone">+39 0577 891261</a>), brindisi in piazza e rientro a Ponelle in 5 minuti.</div>
             </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio del Torrione</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+di+Bacio+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio di Bacìo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Via+delle+Volte+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Via delle Volte</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Museo+del+Cristallo+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">💎 Museo del Cristallo</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=L%27angolo+di+Sapia+Osteria+Colle+di+Val+d%27Elsa" target="_blank" class="btn-maps">🍷 L'Angolo di Sapia (Prenotato)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+San+Galgano+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps">⛪ Abbazia San Galgano</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Eremo+di+Montesiepi+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps">🗡️ Eremo di Montesiepi</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+Antico+Tempio+San+Galgano+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Antico Tempio</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Il+Minestraio+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Il Minestraio</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Torrione (Colle)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+di+Bacio+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Bacìo (Colle)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Via+delle+Volte+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🗺️ Via delle Volte</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=L%27angolo+di+Sapia+Osteria+Colle+di+Val+d%27Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🍷 L'Angolo di Sapia (Prenotato)</a>
           </div>
         </div>
       </div>
@@ -624,32 +638,49 @@
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-green">Rilassato ~4h</span> &bull; Venerdì 1 Gennaio &bull; 5-15 min auto</div>
-            <div class="card-name">Sentierelsa & Casole d'Elsa</div>
+            <div class="card-subtitle"><span class="tag tag-green">Anti-Noia 1° Gen</span> &bull; Venerdì 1 Gennaio &bull; Natura + Terme Calde</div>
+            <div class="card-name">Cascata Sentierelsa & Terme Calde a Rapolano</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Rilassato</strong> (Natura + Borgo) &bull; ~4h nella fascia di luce (11:45-16:15)</div>
+          <div class="pace-bar">Ritmo: <strong>Attivo e aperto il 1° gennaio</strong> &bull; Zero musei chiusi: cascata + piscine termali a 39°C</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">Mattina fino alle 11:30</div>
-              <div class="slot-text">Risveglio lento del primo dell'anno e colazione/brunch in casa.</div>
+              <div class="slot-time">Mattina fino alle 10:45</div>
+              <div class="slot-text">Risveglio comodo e colazione/brunch in casa.</div>
             </div>
             <div>
-              <div class="slot-time">11:45-14:15 (~2h-2h30)</div>
-              <div class="slot-text"><strong>Sentierelsa (Parco Fluviale):</strong> sentiero lineare facile di <strong>~2 km a tratta (4-5 km A/R)</strong> tra <strong>Ponte di San Marziale (Gracciano)</strong> (ingresso sud consigliato) e <strong>Ponte di Spugna</strong>, con sosta alla <strong>Cascata del Diborrato</strong> (salto 10-15 m, terrazza panoramica). Accesso libero anche il 1° gennaio; servono <strong>scarpe da trekking/antiscivolo</strong> (guadi su pietre con corde, non adatto a passeggini; evitare in caso di pioggia o piena).</div>
+              <div class="slot-time">11:00-12:45 (~1h30-1h45 a passo vivace)</div>
+              <div class="slot-text"><strong>Sentierelsa (Parco Fluviale):</strong> da <strong>Ponte di San Marziale (Gracciano)</strong> fino alla <strong>Cascata del Diborrato</strong> e rientro (~4-5 km A/R, ingresso libero 365 giorni; servono <strong>scarpe da trekking/antiscivolo</strong>, evitare i guadi se ha piovuto forte).</div>
             </div>
             <div>
-              <div class="slot-time">14:30-16:15 (~1h30-1h45)</div>
-              <div class="slot-text"><strong>Casole d'Elsa</strong> (15 min auto): passeggiata tra mura, <strong>Rocca Senese</strong> (esterni), <strong>Collegiata di Santa Maria Assunta</strong> e Via Casolani prima del tramonto (16:45). <em>Il 1° gennaio musei e negozi in borgo sono per lo più chiusi.</em></div>
+              <div class="slot-time">13:00-13:45</div>
+              <div class="slot-text">Pausa rapida a Casailcambio (spuntino + borsa con costume, accappatoio, ciabatte e cuffia).</div>
+            </div>
+            <div>
+              <div class="slot-time">14:00-14:45 (~45-50 min auto scorrevole via RA3/Siena-Bettolle)</div>
+              <div class="slot-text">Arrivo a <strong>Rapolano Terme</strong>.</div>
+            </div>
+            <div>
+              <div class="slot-time">14:45-18:30 (~3h30)</div>
+              <div class="slot-text"><strong>Piscine Termali Calde all'aperto (perfette col freddo di gennaio):</strong>
+                <ul>
+                  <li><strong>Terme Antica Querciolaia</strong> (Via Trieste 22, apertura festiva indicativa 09:00-20:00, <strong>mezza giornata pomeriggio 14:00-20:00 €21,00</strong> tariffa festiva/alta stagione; ingresso libero, chiamare <a href="tel:+390577724091" class="btn-phone">+39 0577 724091</a> per conferma orario 1° gennaio).</li>
+                  <li><strong>Terme San Giovanni</strong> (Via Terme San Giovanni 52, pomeridiano festivo da <strong>€22,00</strong>, tel. <a href="tel:+390577724039" class="btn-phone">+39 0577 724039</a>, prenotazione fortemente consigliata nei festivi).</li>
+                </ul>
+              </div>
             </div>
           </div>
+          <div class="tip-box">
+            <strong>Piano B (se non volete fare le terme):</strong> sosta rapida di 30-45 min a <strong>Casole d'Elsa</strong> (15 min da Colle, borgo panoramico libero) + giro in auto sulle colline della Montagnola Senese.
+          </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Ponte+di+San+Marziale+Colle+di+Val+d'Elsa" target="_blank" class="btn-park">🅿️ Ingresso Sud San Marziale</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Sentierelsa+Ponte+di+Spugna" target="_blank" class="btn-park">🅿️ Parcheggio Ponte di Spugna</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Cascata+del+Diborrato+Sentierelsa" target="_blank" class="btn-maps">🌊 Cascata del Diborrato</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Casole+d'Elsa" target="_blank" class="btn-park">🅿️ Parcheggio Casole d'Elsa</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ponte+di+San+Marziale+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Ingresso Sud S. Marziale</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cascata+del+Diborrato+Sentierelsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🌊 Cascata Diborrato</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Terme+Antica+Querciolaia+Rapolano+Terme" target="_blank" rel="noopener noreferrer" class="btn-maps">♨️ Antica Querciolaia</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Terme+San+Giovanni+Rapolano+Terme" target="_blank" rel="noopener noreferrer" class="btn-maps">♨️ Terme San Giovanni</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Casole+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Casole d'Elsa (Piano B)</a>
           </div>
         </div>
       </div>
@@ -658,38 +689,55 @@
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
-            <div class="card-subtitle"><span class="tag tag-gold">Bilanciato ~6h30</span> &bull; Sabato 2 Gennaio &bull; 30-35 min auto</div>
-            <div class="card-name">Volterra, Museo Etrusco & Teatro Romano</div>
+            <div class="card-subtitle"><span class="tag tag-blue">Dinamico ~6h30</span> &bull; Sabato 2 Gennaio &bull; Volterra + Geotermia</div>
+            <div class="card-name">Volterra Sprint, Larderello & Fumarole delle Biancane</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <div class="pace-bar">Ritmo: <strong>Bilanciato-Pieno</strong> &bull; ~6h30 fuori &bull; Attenzione: tutti i musei chiudono alle <strong>16:00</strong></div>
+          <div class="pace-bar">Ritmo: <strong>Dinamico anti-noia</strong> &bull; Città etrusca al mattino + paesaggio geotermico "vulcanico" nel pomeriggio</div>
           <div class="timeline">
             <div>
-              <div class="slot-time">09:30-10:05 (35 min auto)</div>
-              <div class="slot-text">Arrivo al <strong>Parcheggio Piazza Martiri della Libertà</strong> (sotto il centro).</div>
+              <div class="slot-time">09:30-10:05 (~35 min auto su SR68)</div>
+              <div class="slot-text">Arrivo a <strong>Volterra</strong> (<strong>Parcheggio Piazza Martiri della Libertà</strong>).</div>
             </div>
             <div>
-              <div class="slot-time">10:15-12:30 (~2h15)</div>
-              <div class="slot-text"><strong>Centro e Museo Etrusco</strong> <em>(con <strong>Volterra Card €23</strong> valida 72h, oppure biglietti singoli; aperture festive fino al 6 gennaio <strong>10:00-16:00</strong>)</em>: <strong>Piazza dei Priori</strong> + interno <strong>Palazzo dei Priori</strong> (~45 min), Duomo e Battistero (~20 min), poi <strong>Museo Etrusco Guarnacci</strong> (Via Don Minzoni 15, <strong>~1h15</strong>: imperdibili l'<em>Ombra della Sera</em> e le urne etrusche).</div>
+              <div class="slot-time">10:05-12:15 (~2h10)</div>
+              <div class="slot-text"><strong>Volterra concentrata (solo i pezzi forti):</strong> <strong>Piazza dei Priori</strong> + <strong>Palazzo dei Priori</strong> (~30 min, 10:00-16:00), <strong>Duomo</strong> (~15 min), <strong>Teatro Romano di Vallebuona</strong> (~30 min, 10:00-16:00) e giro rapido tra le botteghe dell'<strong>alabastro</strong>. <em>Museo Etrusco Guarnacci ~45-60 min solo se vi appassiona; Volterra Card €23 conviene solo per 3+ siti, per una visita veloce meglio biglietti singoli.</em></div>
             </div>
             <div>
-              <div class="slot-time">12:45-14:15 (~1h30)</div>
-              <div class="slot-text"><strong>Pranzo:</strong> <em>Osteria dei Poeti</em> (<strong>12:00-15:00</strong>) oppure <em>Hostaria Il Sacco Fiorentino</em> (Via Giusto Turazza 13, <a href="tel:+39058888537" class="btn-phone">0588 88537</a>, verificare apertura di gennaio).</div>
+              <div class="slot-time">12:15-13:45 (~1h30)</div>
+              <div class="slot-text"><strong>Pranzo a Volterra:</strong> <em>Osteria dei Poeti</em> (12:00-15:00) o <em>Hostaria Il Sacco Fiorentino</em> (Via Giusto Turazza 13, tel. <a href="tel:+39058888537" class="btn-phone">+39 0588 88537</a>, verificare apertura del 2 gennaio).</div>
             </div>
             <div>
-              <div class="slot-time">14:30-16:15 (~1h45)</div>
-              <div class="slot-text"><strong>Teatro Romano di Vallebuona</strong> (~45 min, ingresso entro le <strong>16:00</strong>) + passeggiata nelle <strong>botteghe dell'alabastro</strong> (Via dei Sarti / Via Matteotti). Rientro verso casa alle 16:30.</div>
+              <div class="slot-time">13:50-14:15 (~20 min)</div>
+              <div class="slot-text"><strong>Sosta foto lampo: Le Balze di Volterra</strong> (5 min in auto, parcheggio gratuito in Via di Mandringa presso San Giusto): impressionante voragine "gran canyon" toscana, senza superare le recinzioni.</div>
+            </div>
+            <div>
+              <div class="slot-time">14:15-14:50 (~35 min auto via SR439)</div>
+              <div class="slot-text">Arrivo a <strong>Larderello</strong> (capitale mondiale della geotermia).</div>
+            </div>
+            <div>
+              <div class="slot-time">14:50-16:30 (~1h40)</div>
+              <div class="slot-text"><strong>Esperienza Geotermica Unica (aperta Sabato 2 Gennaio):</strong>
+                <ul>
+                  <li><strong>Museo della Geotermia di Larderello:</strong> aperto <strong>09:00-18:00</strong> (ultimo ingresso 17:15), <strong>INGRESSO GRATUITO</strong>, nessuna prenotazione per singoli/famiglie, tel./WhatsApp <a href="tel:+393421422065" class="btn-phone">+39 342 1422065</a> (~45-50 min, interattivo e insolito).</li>
+                  <li><strong>Ore 16:00, Apertura del Soffione Dimostrativo (~€3):</strong> getto di vapore geotermico ad alta pressione dal vivo.</li>
+                </ul>
+              </div>
             </div>
           </div>
+          <div class="tip-box">
+            <strong>Alternativa o extra all'aperto (15-20 min da Larderello):</strong> <strong>Parco Naturalistico delle Biancane</strong> a Monterotondo Marittimo, sempre aperto e <strong>gratuito</strong>, sentiero facile da ~40 min tra fumarole di vapore che escono dalla terra e rocce sulfuree gialle (spettacolare col freddo di gennaio; geomuseo <strong>MUBIA</strong> aperto sabato 14:00-17:00, €7, tel. <a href="tel:+393351017368" class="btn-phone">+39 335 1017368</a>). Rientro a Ponelle: ~50-55 min da Larderello (via Pomarance/Casole), ~1h15 dalle Biancane (via Radicondoli/Casole).
+          </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" class="btn-park">🅿️ Parcheggio P.za Martiri</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Piazza+dei+Priori+Volterra" target="_blank" class="btn-maps">🗺️ Piazza dei Priori</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Museo+Etrusco+Guarnacci+Volterra" target="_blank" class="btn-maps">🏺 Museo Etrusco Guarnacci</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Teatro+Romano+Volterra" target="_blank" class="btn-maps">🏛️ Teatro Romano</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+dei+Poeti+Volterra" target="_blank" class="btn-maps">🍽️ Osteria dei Poeti</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Hostaria+Il+Sacco+Fiorentino+Volterra" target="_blank" class="btn-maps">🍽️ Hostaria Il Sacco Fiorentino</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ P.za Martiri (Volterra)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Teatro+Romano+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps">🏛️ Teatro Romano</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Osteria+dei+Poeti+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Osteria dei Poeti</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Hostaria+Il+Sacco+Fiorentino+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps">🍽️ Il Sacco Fiorentino</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Le+Balze+Via+di+Mandringa+Volterra" target="_blank" rel="noopener noreferrer" class="btn-park">🅿️ Le Balze / S. Giusto</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Museo+della+Geotermia+Larderello" target="_blank" rel="noopener noreferrer" class="btn-maps">💨 Museo Geotermia</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parco+Naturalistico+delle+Biancane+Monterotondo+Marittimo" target="_blank" rel="noopener noreferrer" class="btn-maps">🌋 Parco delle Biancane</a>
           </div>
         </div>
       </div>
@@ -711,7 +759,7 @@
             </div>
           </div>
           <div class="maps-block">
-            <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🗺️ Alloggio Ponelle</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🗺️ Alloggio Ponelle</a>
           </div>
         </div>
       </div>
@@ -742,7 +790,7 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Alta (Via del Castello) &bull; Tel. +39 0577 891261</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=L%27angolo+di+Sapia+Osteria+Colle+di+Val+d%27Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=L%27angolo+di+Sapia+Osteria+Colle+di+Val+d%27Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
                 <a href="tel:+390577891261" class="btn-phone">📞 Chiama</a>
               </div>
             </div>
@@ -751,7 +799,98 @@
                 <strong>Parcheggi consigliati (fuori ZTL)</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Parcheggio del Torrione (Viale della Rimembranza 15) o Bacìo</span>
               </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-park" style="padding: 4px 8px;">🅿️ Torrione</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-park" style="padding: 4px 8px;">🅿️ Torrione</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Esperienze & Parchi Anti-Noia -->
+      <div class="card">
+        <div class="card-trigger" onclick="toggleCard(this.parentElement)">
+          <div class="card-title-group">
+            <div class="card-subtitle"><span class="tag tag-blue">Orari & Contatti</span> &bull; 27 Dic - 2 Gen</div>
+            <div class="card-name">Esperienze & Parchi Anti-Noia (Orari & Contatti)</div>
+          </div>
+          <div class="trigger-arrow">▼</div>
+        </div>
+        <div class="card-body">
+          <p style="margin-bottom: 8px;">Attività brevi, esperienze panoramiche e attrazioni insolite inserite nel programma dinamico:</p>
+          <div class="links-list">
+            <div class="link-item">
+              <div>
+                <strong>Parco Sculture del Chianti (27 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">10:00-16:00 (ultimo ing. 15:00) &bull; €10 intero &bull; Prenotazione consigliata</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Parco+Sculture+del+Chianti+Pievasciata" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.parcosculturechianti.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577357151" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Funicolare & Musei Certaldo Alto (28 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Funicolare 07:30-19:30 (€1,50 A/R) &bull; Palazzo Pretorio & Casa Boccaccio aperti lun 10:00-13:00 / 14:30-16:30</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Boccaccio+Certaldo" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Abbazia di Monte Oliveto Maggiore (30 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Mercoledì 09:30-12:20 / 14:30-16:40 &bull; Chiostro affrescato</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+Monte+Oliveto+Maggiore+Asciano" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577707258" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Abbazia di San Galgano & Montesiepi (31 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">09:00-18:00 (26 dic-7 gen) &bull; €8 Abbazia / Montesiepi gratis</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+San+Galgano+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.fondazionesangalgano.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577049312" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Terme Antica Querciolaia (Rapolano, 1 Gen / 30 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">09:00-20:00 (31/12 fino 19:00) &bull; Pomeriggio festivo €21</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Terme+Antica+Querciolaia+Rapolano+Terme" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.termeaq.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577724091" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Terme San Giovanni (Rapolano, 1 Gen / 30 Dic)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Pomeriggio festivo da €22 &bull; Prenotazione consigliata nei festivi</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Terme+San+Giovanni+Rapolano+Terme" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.termesangiovanni.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
+                <a href="tel:+390577724039" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Museo della Geotermia Larderello & Biancane (2 Gen)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Larderello 09:00-18:00 gratis + Soffione ore 16:00 (~€3) &bull; Parco Biancane gratis sempre aperto / MUBIA sab 10-13 / 14-17 (€7)</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Museo+della+Geotermia+Larderello" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Larderello</a>
+                <a href="tel:+393421422065" class="btn-phone">📞</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Parco+Naturalistico+delle+Biancane+Monterotondo+Marittimo" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Biancane</a>
+                <a href="tel:+393351017368" class="btn-phone">📞</a>
+              </div>
             </div>
           </div>
         </div>
@@ -775,8 +914,8 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Tel. +39 0577 950153 / +39 345 5307767</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.fattoriapoggioalloro.com" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Fattoria+Poggio+Alloro+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.fattoriapoggioalloro.com" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
                 <a href="tel:+390577950153" class="btn-phone">📞</a>
               </div>
             </div>
@@ -794,7 +933,7 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Locali tradizionali a 5-10 minuti da Ponelle con orari settimanali verificati:</p>
+          <p style="margin-bottom: 8px;">Locali tradizionali a prezzi onesti lungo il nuovo itinerario (no pizzerie, no gourmet):</p>
           <div class="links-list">
             <!-- Paradisi -->
             <div class="link-item">
@@ -803,8 +942,8 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa (P.za Arnolfo) &bull; Chiuso mercoledì (chiamare per conferma 26/12)</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.anticatrattoriaparadisi.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+di+Paradisi+Enrico+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.anticatrattoriaparadisi.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
                 <a href="tel:+390577923747" class="btn-phone">📞</a>
               </div>
             </div>
@@ -815,8 +954,8 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Colle Bassa (Via Oberdan) &bull; Ribollita, pappardelle, tagliata (confermare orari 26/12)</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+del+Cambio+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://trattoriadelcambio.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+del+Cambio+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://trattoriadelcambio.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
                 <a href="tel:+393392346551" class="btn-phone">📞</a>
               </div>
             </div>
@@ -827,7 +966,7 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Campagna Colle (5 min da Ponelle) &bull; Brace a vista &bull; Chiuso lun-mar</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+La+Speranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+La+Speranza+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
                 <a href="tel:+390577929696" class="btn-phone">📞 Chiama</a>
               </div>
             </div>
@@ -838,33 +977,102 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">A 10 min da Colle &bull; Pici, ribollita e taglieri &bull; Aperto anche domenica</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.bardellorso.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bar+dell'Orso+Monteriggioni" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.bardellorso.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
                 <a href="tel:+390577304220" class="btn-phone">📞</a>
+              </div>
+            </div>
+            <!-- Antica Trattoria La Torre -->
+            <div class="link-item">
+              <div>
+                <strong>Antica Trattoria La Torre (Castellina)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Castellina in Chianti, P.za del Comune &bull; Aperta domenica 12-14:30 / 19-21:30</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Antica+Trattoria+La+Torre+Castellina+in+Chianti" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577740236" class="btn-phone">📞 Chiama</a>
+              </div>
+            </div>
+            <!-- Osteria Le Panzanelle -->
+            <div class="link-item">
+              <div>
+                <strong>Osteria Le Panzanelle (Radda)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Loc. Lucarelli, Radda in Chianti &bull; Primi ~11€, secondi ~14-15€ &bull; Chiuso lunedì</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Osteria+Le+Panzanelle+Radda+in+Chianti" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577733511" class="btn-phone">📞 Chiama</a>
+              </div>
+            </div>
+            <!-- Osteria da Chichibio -->
+            <div class="link-item">
+              <div>
+                <strong>Osteria da Chichibio (Certaldo Alto)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Via Boccaccio &bull; Aperta lunedì 12-15 &bull; ~20-30€</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Osteria+da+Chichibio+Certaldo+Alto" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390571652504" class="btn-phone">📞 Chiama</a>
+              </div>
+            </div>
+            <!-- Ristorante Antico Tempio -->
+            <div class="link-item">
+              <div>
+                <strong>Ristorante Antico Tempio (San Galgano)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Loc. San Galgano &bull; Aperto giovedì 12:30-14:30</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Ristorante+Antico+Tempio+San+Galgano+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577756366" class="btn-phone">📞 Chiama</a>
+              </div>
+            </div>
+            <!-- Il Minestraio -->
+            <div class="link-item">
+              <div>
+                <strong>Il Minestraio (Chiusdino)</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Via Umberto I, Chiusdino &bull; Aperto giovedì 12:30-14:00</span>
+              </div>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <a href="https://www.google.com/maps/search/?api=1&query=Il+Minestraio+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="tel:+390577751143" class="btn-phone">📞 Chiama</a>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Firenze Musei -->
+      <!-- Firenze (Musei, Mercato & Parcheggi) -->
       <div class="card">
         <div class="card-trigger" onclick="toggleCard(this.parentElement)">
           <div class="card-title-group">
             <div class="card-subtitle"><span class="tag tag-gold">Opzionale Online</span> &bull; 29 Dicembre (Martedì)</div>
-            <div class="card-name">Musei Firenze (Uffizi / Accademia)</div>
+            <div class="card-name">Firenze (Musei, Mercato & Parcheggi)</div>
           </div>
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Spostato al martedì perché Uffizi e Galleria dell'Accademia sono <strong>chiusi il lunedì</strong>. <em>Uffizi 2-3h / Accademia 1-1h30: meglio sceglierne uno solo.</em></p>
+          <p style="margin-bottom: 8px;">Per una visita sprint: <strong>Accademia</strong> (~45-60 min) o <strong>Palazzo Vecchio</strong> (~1h) sono molto più rapidi degli <strong>Uffizi</strong> (2h-2h30 max). Uffizi e Accademia sono aperti il martedì.</p>
           <div class="links-list">
             <div class="link-item">
               <div>
-                <strong>B-Ticket Ufficiale Uffizi</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietteria ufficiale statale</span>
+                <strong>B-Ticket Ufficiale Uffizi / Accademia</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietteria ufficiale statale (meglio Accademia se volete stare veloci)</span>
               </div>
-              <a href="https://www.b-ticket.com/b-ticket/uffizi/" target="_blank" class="btn-action">Biglietti ↗</a>
+              <a href="https://www.b-ticket.com/b-ticket/uffizi/" target="_blank" rel="noopener noreferrer" class="btn-action">Biglietti ↗</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Mercato Centrale Firenze</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">San Lorenzo &bull; 09:00-23:00 &bull; Pranzo sprint senza fila al 1° piano</span>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Mercato+Centrale+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Officina Profumo-Farmaceutica SMN</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Via della Scala 16 &bull; 09:30-20:00 &bull; Ingresso gratuito (~20 min)</span>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Officina+Profumo+Farmaceutica+di+Santa+Maria+Novella+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
             </div>
             <div class="link-item">
               <div>
@@ -872,8 +1080,8 @@
                 <span style="font-size: 0.75rem; color: var(--text-muted);">4-10h €5,00 (24h €7) &bull; Tram T1 in 22 min (€2)</span>
               </div>
               <div style="display: flex; gap: 6px; align-items: center;">
-                <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
-                <a href="https://www.parcheggiovillacostanza.it" target="_blank" class="btn-action">Sito ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+                <a href="https://www.parcheggiovillacostanza.it" target="_blank" rel="noopener noreferrer" class="btn-action">Sito ↗</a>
               </div>
             </div>
             <div class="link-item">
@@ -881,7 +1089,14 @@
                 <strong>Parcheggio Oltrarno - La Calza (Porta Romana)</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Fuori ZTL &bull; ~€3,00/h &bull; 15-20 min a piedi da Ponte Vecchio</span>
               </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+            </div>
+            <div class="link-item">
+              <div>
+                <strong>Parcheggio Piazzale Michelangelo</strong><br>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Fuori ZTL diurna &bull; €1 1ª ora / €2 succ. &bull; 5-10 min a piedi da San Miniato</span>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazzale+Michelangelo+Firenze" target="_blank" rel="noopener noreferrer" class="btn-park" style="padding: 4px 8px;">🅿️ Maps</a>
             </div>
           </div>
         </div>
@@ -897,14 +1112,14 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Pass unico salta-fila per Duomo, Libreria Piccolomini, Cripta, Battistero, Museo dell'Opera e Facciatone. <strong>€14 intero in inverno</strong> (valido 3 giorni, <strong>~2h totali</strong>). Orario festivo: <strong>10:00-19:00</strong> (ultimo ingresso 18:30).</p>
+          <p style="margin-bottom: 8px;">Pass unico salta-fila per Duomo, Libreria Piccolomini, Cripta, Battistero, Museo dell'Opera e Facciatone. <strong>€14 intero in inverno</strong> (valido 3 giorni, <strong>~1h30-2h</strong>). Orario festivo: <strong>10:00-19:00</strong> (ultimo ingresso 18:30).</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>Opera Duomo Siena</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">Biglietto unico integrato (€14 inverno)</span>
               </div>
-              <a href="https://operaduomo.siena.it/biglietti/" target="_blank" class="btn-action">Acquista ↗</a>
+              <a href="https://operaduomo.siena.it/biglietti/" target="_blank" rel="noopener noreferrer" class="btn-action">Acquista ↗</a>
             </div>
           </div>
         </div>
@@ -920,21 +1135,21 @@
           <div class="trigger-arrow">▼</div>
         </div>
         <div class="card-body">
-          <p style="margin-bottom: 8px;">Pass cumulativi comodi per risparmiare rispetto ai biglietti singoli:</p>
+          <p style="margin-bottom: 8px;">Pass cumulativi comodi se fate più interni nello stesso borgo:</p>
           <div class="links-list">
             <div class="link-item">
               <div>
                 <strong>San Gimignano Pass (28 Dic)</strong><br>
                 <span style="font-size: 0.75rem; color: var(--text-muted);">€15 intero &bull; Torre Grossa + Musei Civici + Duomo (valido 3 giorni)</span>
               </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Torre+Grossa+San+Gimignano" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Torre+Grossa+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
             </div>
             <div class="link-item">
               <div>
                 <strong>Volterra Card (2 Gen)</strong><br>
-                <span style="font-size: 0.75rem; color: var(--text-muted);">€23 intero / €18 ridotto / €32 famiglia &bull; Museo Guarnacci, Palazzo dei Priori, Teatro Romano, Pinacoteca, Ecomuseo Alabastro (10:00-16:00)</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">€23 intero / €18 ridotto / €32 famiglia &bull; Conviene solo per 3+ siti; per visita sprint meglio biglietti singoli (10:00-16:00)</span>
               </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Museo+Etrusco+Guarnacci+Volterra" target="_blank" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Museo+Etrusco+Guarnacci+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps" style="padding: 4px 8px;">📍 Maps</a>
             </div>
           </div>
         </div>
@@ -946,7 +1161,7 @@
       <div class="stay-banner">
         <h2>Casailcambio</h2>
         <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 8px;">Località Ponelle, 53034 Colle di Val d'Elsa (SI)</p>
-        <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps" style="display: inline-flex; margin-bottom: 8px;">🗺️ Invia Posizione Casa a Google Maps</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Localit%C3%A0+Ponelle+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps" style="display: inline-flex; margin-bottom: 8px;">🗺️ Invia Posizione Casa a Google Maps</a>
         <div class="stay-grid">
           <div class="stay-cell">
             <div class="label">DATE</div>
@@ -971,18 +1186,28 @@
         <div style="padding: 16px;">
           <h4 style="color: #fff; margin-bottom: 12px;">🚗 Navigatore Rapido da Ponelle</h4>
           <div style="display: flex; flex-direction: column; gap: 8px;">
-            <a href="https://www.google.com/maps/search/?api=1&query=Conad+Via+Masson+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🛒 Conad Colle (Aperto 26 Dic 08-20, 5 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Coop+Colle+di+Val+d'Elsa+Via+Valdelsa" target="_blank" class="btn-maps">🛒 Coop Colle Bassa (Chiusa 26 Dic, 5 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🅿️ Colle Alta - Parcheggio del Torrione (fuori ZTL, 7 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+di+Bacio+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🅿️ Colle Alta - Parcheggio di Bacìo (fuori ZTL, 7 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" class="btn-maps">🅿️ Firenze - Parcheggio Villa Costanza (A1 + Tram T1, ~45 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" class="btn-maps">🅿️ Firenze - Parcheggio Oltrarno La Calza (fuori ZTL, ~55 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Ponte+di+San+Marziale+Colle+di+Val+d'Elsa" target="_blank" class="btn-maps">🌊 Sentierelsa Ingresso Sud - Ponte San Marziale (6 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Sentierelsa+Ponte+di+Spugna" target="_blank" class="btn-maps">🌊 Sentierelsa Fiume Elsa - Ponte di Spugna (6 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" class="btn-maps">🏰 Monteriggioni Castello (14 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" class="btn-maps">🏰 San Gimignano P1 Giubileo (18 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Santa+Caterina+Siena" target="_blank" class="btn-maps">🏛️ Siena Parcheggio S. Caterina (22 min)</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" class="btn-maps">🗿 Volterra Parcheggio Centro (30 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Conad+Via+Masson+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🛒 Conad Colle (Aperto 26 Dic 08-20, 5 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Coop+Colle+di+Val+d'Elsa+Via+Valdelsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🛒 Coop Colle Bassa (Chiusa 26 Dic, 5 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+del+Torrione+Viale+della+Rimembranza+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🅿️ Colle Alta - Parcheggio del Torrione (fuori ZTL, 7 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+di+Bacio+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🅿️ Colle Alta - Parcheggio di Bacìo (fuori ZTL, 7 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Villa+Costanza+Scandicci+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🅿️ Firenze - Parcheggio Villa Costanza (A1 + Tram T1, ~45 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Oltrarno+La+Calza+Piazza+della+Calza+Firenze" target="_blank" rel="noopener noreferrer" class="btn-maps">🅿️ Firenze - Parcheggio Oltrarno La Calza (fuori ZTL, ~55 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ponte+di+San+Marziale+Colle+di+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">🌊 Sentierelsa Ingresso Sud - Ponte San Marziale (6 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Sentierelsa+Ponte+di+Spugna" target="_blank" rel="noopener noreferrer" class="btn-maps">🌊 Sentierelsa Fiume Elsa - Ponte di Spugna (6 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Castello+Monteriggioni" target="_blank" rel="noopener noreferrer" class="btn-maps">🏰 Monteriggioni Castello (14 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Castellina+in+Chianti+Via+delle+Volte" target="_blank" rel="noopener noreferrer" class="btn-maps">🍷 Castellina in Chianti (~25 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parco+Sculture+del+Chianti+Pievasciata" target="_blank" rel="noopener noreferrer" class="btn-maps">🌳 Parco Sculture del Chianti - Pievasciata (~30 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+1+Giubileo+San+Gimignano" target="_blank" rel="noopener noreferrer" class="btn-maps">🏰 San Gimignano P1 Giubileo (18 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Boccaccio+Certaldo" target="_blank" rel="noopener noreferrer" class="btn-maps">🚡 Certaldo - Parcheggio P.za Boccaccio / Funicolare (~25 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cappella+di+San+Michele+Arcangelo+Semifonte+Barberino+Val+d'Elsa" target="_blank" rel="noopener noreferrer" class="btn-maps">⛪ Cappella di Semifonte - Petrognano (~25 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Santa+Caterina+Siena" target="_blank" rel="noopener noreferrer" class="btn-maps">🏛️ Siena Parcheggio S. Caterina (22 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+Monte+Oliveto+Maggiore+Asciano" target="_blank" rel="noopener noreferrer" class="btn-maps">🌄 Abbazia di Monte Oliveto Maggiore (~55 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Abbazia+di+San+Galgano+Chiusdino" target="_blank" rel="noopener noreferrer" class="btn-maps">🗡️ Abbazia di San Galgano (~40-45 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Terme+Antica+Querciolaia+Rapolano+Terme" target="_blank" rel="noopener noreferrer" class="btn-maps">♨️ Terme Antica Querciolaia - Rapolano (~45-50 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Piazza+Martiri+della+Libert%C3%A0+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps">🗿 Volterra Parcheggio Centro (30 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parcheggio+Le+Balze+Via+di+Mandringa+Volterra" target="_blank" rel="noopener noreferrer" class="btn-maps">🏜️ Le Balze di Volterra - Parcheggio San Giusto (~35 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Museo+della+Geotermia+Larderello" target="_blank" rel="noopener noreferrer" class="btn-maps">💨 Museo della Geotermia - Larderello (~50-55 min)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parco+Naturalistico+delle+Biancane+Monterotondo+Marittimo" target="_blank" rel="noopener noreferrer" class="btn-maps">🌋 Parco delle Biancane - Monterotondo Marittimo (~1h15)</a>
           </div>
         </div>
       </div>
